@@ -9,6 +9,7 @@ equivalent (no input can tell them apart) are listed in EQUIVALENT with a reason
 from __future__ import annotations
 
 import json
+import os
 import re
 import subprocess
 import sys
@@ -123,7 +124,8 @@ EQUIVALENT: list[tuple[int, str]] = []
 
 
 def run_tests() -> bool:
-    return subprocess.run(PYTEST, cwd=ROOT, capture_output=True).returncode == 0
+    env = dict(os.environ, STATIONREG_MUTATION="1")       # tests/conftest.py then skips Hypothesis shrinking
+    return subprocess.run(PYTEST, cwd=ROOT, capture_output=True, env=env).returncode == 0
 
 
 def count_tests() -> int:

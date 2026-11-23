@@ -62,9 +62,9 @@
   "SSO": 12
  },
  "n_instruments": 31,
- "n_evidence": 50,
+ "n_evidence": 51,
  "evidence_by_status": {
-  "VERIFIED": 50
+  "VERIFIED": 51
  },
  "n_watch": 7,
  "watch_by_kind": {

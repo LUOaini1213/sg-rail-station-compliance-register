@@ -31,7 +31,7 @@ Legislation quoted here is subject to the copyright of the Singapore Government 
   was found in the cited source on 2026-11-24 (12 against a provision of an Act or regulation,
   30 against a page or circular of the responsible agency). **16 are UNVERIFIED**
   pointers with no quotation, because the source could not be opened or may not be quoted; each says why.
-  With supporting evidence, watch-log and checklist rows, 112 of 112 quotations were confirmed
+  With supporting evidence, watch-log and checklist rows, 113 of 113 quotations were confirmed
   in 31 sources. See [docs/register.md](docs/register.md).
 - **Applicability is mostly conditional.** Only 12 rows are marked APPLIES; 16 are LIKELY and
   30 DEPEND ON FACTS such as a Gazette designation, an asset the station may not have, or which
@@ -85,16 +85,16 @@ Legislation quoted here is subject to the copyright of the Singapore Government 
 | OB-024 | Electrical | Electricity Act 2001 and the Electricity (Electrical Installations) Regulations | Neither source could be opened: Singapore Statutes Online blocks scripted reading and EMA's website returns a bot-protection page. |
 | OB-025 | Electrical | Electricity Act 2001 and the Electricity (Electrical Installations) Regulations | Not opened, for the reasons given in the electrical installation licence row. |
 | OB-026 | Environmental health | Environmental Public Health Act 1987 and NEA's Code of Practice on Environmental Health | NEA's advisory to owners of public toilets was read on 2026-11-24: it calls the provision of basic amenities a legal requirement and recommends cleaning frequencies by type of premises. |
-| OB-027 | Environmental health | Smoking (Prohibition in Certain Places) Act 1992 | NEA's overview page was read on 2026-11-24 and is not quoted (NEA Terms of Use). |
+| OB-027 | Environmental health | Smoking (Prohibition in Certain Places) Act | NEA's overview page was read on 2026-11-24 and is not quoted (NEA Terms of Use). |
 | OB-028 | Vector control | Control of Vectors and Pesticides Act 1998 | Not opened. |
 | OB-029 | Water and used water | Public Utilities (Water Supply) Regulations | PUB's page on water storage tanks was read on 2026-11-24: it describes an annual certification, says late certification is an offence under the Regulations and states a maximum fine and prison term. |
 | OB-030 | Water and used water | Public Utilities (Water Supply) Regulations | PUB's page was read on 2026-11-24: it gives a consumption threshold of 60,000 cubic metres in the previous year and submission dates of 31 March, 30 April and 30 June. |
 | OB-031 | Water and used water | Sewerage and Drainage Act 1999 and the Sewerage and Drainage (Trade Effluent) Regulations | PUB's written-approval page was read on 2026-11-24 and is not quoted (PUB Terms of Use not readable by script). |
 | OB-032 | Waste | Environmental Public Health Act 1987 (mandatory waste reporting) | NEA's mandatory waste reporting page was read on 2026-11-24 and is not quoted (NEA Terms of Use). |
 | OB-033 | Waste | Environmental Public Health Act 1987 and regulations on general and toxic industrial waste | Not opened: no source was read for this row. |
-| OB-034 | Personal data | Personal Data Protection Act 2012 | Not read: the PDPC page titled 'Data Protection Obligations' renders its text in the browser and returned no content to a script, and the Act could not be opened on Singapore Statutes Online. |
-| OB-035 | Personal data | Personal Data Protection Act 2012 | Not read: the PDPC page is listed in the site map but was not opened; the Act could not be opened. |
-| OB-036 | Communications and signage | Telecommunications Act 1999 (radio-communication licensing) | Not read: the IMDA page titled 'Network Licence (Localised Private Network)' renders its text in the browser and returned no content to a script. |
+| OB-034 | Personal data | Personal Data Protection Act | Not read: the PDPC page titled 'Data Protection Obligations' renders its text in the browser and returned no content to a script, and the Act could not be opened on Singapore Statutes Online. |
+| OB-035 | Personal data | Personal Data Protection Act | Not read: the PDPC page is listed in the site map but was not opened; the Act could not be opened. |
+| OB-036 | Communications and signage | Telecommunications Act (radio-communication licensing) | Not read: the IMDA page titled 'Network Licence (Localised Private Network)' renders its text in the browser and returned no content to a script. |
 
 Conflicts between sources:
 
