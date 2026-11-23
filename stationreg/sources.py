@@ -5,8 +5,10 @@ URL, size and SHA-256 of each page go into data/sources_manifest.csv.
 
 Singapore Statutes Online (SSO) has two access rules that this module enforces in code:
   * its Terms of Use allow extraction by automated means only between 3 a.m. and 7 a.m. Singapore time;
-  * its robots.txt asks for a crawl delay of 6 seconds.
-Outside the window an SSO page can be read from the cache but is never requested.
+  * its robots.txt asks for a crawl delay of 6 seconds (this module waits longer, see SSO_DELAY_S).
+Outside the window an SSO page can be read from the cache but is never requested. If the site answers
+with a bot-detection challenge instead of a page, fetching stops at once: the challenge is not attempted
+and the request is not retried.
 """
 from __future__ import annotations
 
@@ -22,11 +24,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".cache" / "raw"
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+UA = "legislation-lookup-script/1.0 (low volume; personal research, non-commercial)"   # says plainly that it is a script
 SGT = dt.timezone(dt.timedelta(hours=8))
 SSO_HOST = "sso.agc.gov.sg"
 SSO_WINDOW = (3, 7)          # hours, Singapore time: [3, 7)
-SSO_DELAY_S = 6.0
+SSO_DELAY_S = 120.0          # robots.txt asks for 6 seconds; the site challenged this client at 6 and at 60, so wait two minutes
 OTHER_DELAY_S = 2.0
 # Hosts whose published terms rule out copying pages by an automatic device without written permission.
 # They are never requested by this code; the obligations they administer are sourced from the statutes.
@@ -36,6 +38,10 @@ INLINE = r"(?i)</?(b|strong|em|i|span|a|u|sup|sub|font|small|mark)(\s[^>]*)?>"
 
 class OutsideWindow(RuntimeError):
     """Raised when an SSO page is not cached and the permitted extraction window is closed."""
+
+
+class Challenged(RuntimeError):
+    """Raised when a site answers with a bot-detection challenge or an empty body; never retried automatically."""
 
 
 class NotPermitted(RuntimeError):
@@ -88,15 +94,18 @@ def cache_path(url: str, cache: Path = CACHE) -> Path:
     return cache / hashlib.sha256(url.encode()).hexdigest()[:20]
 
 
+def _stamp(url: str, cache: Path) -> Path:
+    return cache / (".last_" + re.sub(r"[^a-z0-9.]", "_", host(url)))
+
+
 def _wait(url: str, cache: Path) -> None:
-    """Keep at least the per-host delay between two requests to the same host, across processes."""
-    stamp = cache / (".last_" + re.sub(r"[^a-z0-9.]", "_", host(url)))
+    """Keep at least the per-host delay after the end of the previous request to the same host, across processes."""
+    stamp = _stamp(url, cache)
     delay = SSO_DELAY_S if is_sso(url) else OTHER_DELAY_S
     if stamp.exists():
         gap = time.time() - stamp.stat().st_mtime
         if gap < delay:
             time.sleep(delay - gap)
-    stamp.write_text("", encoding="utf-8")
 
 
 def fetch(url: str, cache: Path = CACHE, refresh: bool = False) -> Path:
@@ -111,9 +120,16 @@ def fetch(url: str, cache: Path = CACHE, refresh: bool = False) -> Path:
         raise OutsideWindow(f"{url}: not cached, and SSO may only be extracted by script from 03:00 to 07:00 SGT")
     _wait(url, cache)
     wire = urllib.parse.quote(url, safe=":/?&=%#+,;@()~!*'$[]")   # percent-encode non-ASCII characters
-    subprocess.run(["curl", "-sL", "-m", "90", "-A", UA, "-o", str(raw), wire], check=False)
+    done = subprocess.run(["curl", "-sL", "-m", "90", "-A", UA, "-o", str(raw), "-w", "%{http_code}", wire],
+                          check=False, capture_output=True, text=True)
+    code = (getattr(done, "stdout", "") or "").strip()
+    size = raw.stat().st_size if raw.exists() else 0
+    _stamp(url, cache).write_text("", encoding="utf-8")
     (cache / ".log").open("a", encoding="utf-8").write(
-        f"{dt.datetime.now(SGT).isoformat(timespec='seconds')}\t{url}\t{raw.stat().st_size if raw.exists() else 0}\n")
+        "\t".join((dt.datetime.now(SGT).isoformat(timespec="seconds"), url, str(size), code)) + "\n")
+    if is_sso(url) and (size == 0 or code == "202"):
+        raw.unlink(missing_ok=True)
+        raise Challenged(f"{url}: HTTP {code or '?'} with {size} bytes; the site is challenging automated requests")
     return raw
 
 

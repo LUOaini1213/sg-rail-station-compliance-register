@@ -1,10 +1,12 @@
 """Read legislation from Singapore Statutes Online (SSO) into a local, git-ignored working cache.
 
-A document (an Act or a piece of subsidiary legislation) is requested as its whole-document page plus
-the lazily loaded parts that page refers to, then split into provisions keyed by SSO's own anchor ids
-(for example "pr35-" for section 35), so that a quotation can be checked against the exact provision
-it is attributed to. Every request goes through stationreg.sources.fetch, which enforces SSO's
-permitted window for automated extraction (03:00 to 07:00 Singapore time) and a six-second gap.
+A document (an Act or a piece of subsidiary legislation) is read through a small number of ordinary
+page requests: its whole-document page (which carries the table of contents and the first part of the
+text) and, where later provisions are needed, one page that lists them in SSO's own "ProvIds" form.
+The text is split into provisions keyed by SSO's anchor ids (for example "pr35-" for section 35), so
+that a quotation can be checked against the exact provision it is attributed to. Every request goes
+through stationreg.sources.fetch, which enforces SSO's permitted window for automated extraction
+(03:00 to 07:00 Singapore time), a long gap between requests, and a hard stop on any bot challenge.
 """
 from __future__ import annotations
 
@@ -28,47 +30,16 @@ def provision_url(path: str, prov_id: str) -> str:
     return f"{BASE}{path}?ProvIds={prov_id}#{prov_id}"
 
 
+def whole_url(path: str) -> str:
+    return f"{BASE}{path}?WholeDoc=1"
+
+
+def provisions_url(path: str, ids: list[str]) -> str:
+    return f"{BASE}{path}?ProvIds={','.join(ids)}"
+
+
 def slug(path: str) -> str:
     return re.sub(r"[^A-Za-z0-9]+", "_", path).strip("_")
-
-
-def _global_vars(page: str) -> dict:
-    out: dict = {}
-    for blob in re.findall(r"global-vars\"\s+data-json='([^']*)'", page):
-        try:
-            out.update(json.loads(html.unescape(blob)))
-        except json.JSONDecodeError:
-            continue
-    return out
-
-
-def series_ids(page: str) -> list[str]:
-    """Ids of the parts of the document that the whole-document page loads lazily, in page order."""
-    ids = re.findall(r'class="dms"[^>]*data-field="seriesId"[^>]*data-term="([0-9a-f-]+)"', page)
-    seen, out = set(), []
-    for i in ids:
-        if i not in seen:
-            seen.add(i)
-            out.append(i)
-    return out
-
-
-def fetch_document(path: str, refresh: bool = False) -> str:
-    """Return the assembled HTML of a whole document, requesting what is not yet cached."""
-    base_url = doc_url(path) + "?WholeDoc=1"
-    page = sources.fetch(base_url, refresh=refresh).read_text(encoding="utf-8", errors="replace")
-    toc = _global_vars(page).get("tocSysId", "")
-    parts, done, queue = [page], set(), series_ids(page)
-    while queue:                                 # a lazily loaded part may itself refer to further parts
-        sid = queue.pop(0)
-        if sid in done:
-            continue
-        done.add(sid)
-        url = f"{BASE}Details/GetLazyLoadContent?TocSysId={toc}&SeriesId={sid}"
-        part = sources.fetch(url, refresh=refresh).read_text(encoding="utf-8", errors="replace")
-        parts.append(part)
-        queue += [x for x in series_ids(part) if x not in done]
-    return "\n".join(parts)
 
 
 def title_of(page: str) -> str:
@@ -98,15 +69,22 @@ def timeline(page: str) -> list[dict]:
     return sorted(out, key=lambda r: (r["date"], r["note"]))
 
 
-def split_provisions(doc_html: str) -> dict[str, dict]:
-    """Split assembled HTML into provisions: {anchor id: {'heading': ..., 'text': ...}}.
+def toc(page: str) -> list[list[str]]:
+    """Table of contents as [anchor id, label] pairs, parts and provisions in page order."""
+    out, seen = [], set()
+    for pid, label in re.findall(r'<input[^>]*?name="item" value="([^"]+)"[^>]*>\s*<label[^>]*>(.*?)</label>', page, flags=re.S):
+        if pid not in seen and not pid.endswith("."):          # "root-." and "toc-." are page controls, not provisions
+            seen.add(pid)
+            out.append([pid, sources.norm(sources.html_text(label))])
+    return out
 
-    A provision starts at an element whose id looks like "pr35-" (sections, regulations, paragraphs)
-    or at a Schedule heading, and runs to the next such start.
+
+def split_provisions(doc_html: str) -> dict[str, dict]:
+    """Split page HTML into provisions: {anchor id: {'heading': ..., 'text': ...}}.
+
+    A provision starts at a heading cell whose id looks like "pr35-" and runs to the next such start.
     """
     marks = [(m.start(), m.group(1)) for m in re.finditer(r'<td class="prov1Hdr" id="(pr[0-9A-Za-z]+-)"', doc_html)]
-    marks += [(m.start(), m.group(1)) for m in re.finditer(r'<td class="sHdr" id="(Sc[0-9A-Za-z]*-)"', doc_html)]
-    marks.sort()
     out: dict[str, dict] = {}
     for k, (pos, pid) in enumerate(marks):
         end = marks[k + 1][0] if k + 1 < len(marks) else len(doc_html)
@@ -114,38 +92,55 @@ def split_provisions(doc_html: str) -> dict[str, dict]:
         text = sources.norm(sources.html_text(chunk))
         text = text.split(" Singapore Statutes Online FAQs Feedback", 1)[0]     # page footer after the last provision
         heading = sources.norm(sources.html_text(chunk.split("</td>", 1)[0] + "</td>"))
-        if pid not in out:                      # the first copy wins if a part was loaded twice
+        if pid not in out:                      # the first copy wins if a provision was requested twice
             out[pid] = {"heading": heading, "text": text}
     return out
 
 
-def store_document(path: str, refresh: bool = False) -> dict:
-    """Fetch, split and save a document under .cache/sso/; return its summary record."""
+def _pages_file(path: str) -> Path:
+    return STORE / (slug(path) + ".pages.json")
+
+
+def _pages(path: str) -> list[str]:
+    f = _pages_file(path)
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+
+
+def request(path: str, ids: list[str] | None = None, refresh: bool = False) -> dict:
+    """Fetch one page of a document (the whole-document page, or the listed provisions) and rebuild its record."""
     STORE.mkdir(parents=True, exist_ok=True)
-    doc_html = fetch_document(path, refresh=refresh)
-    base = doc_html.split("\n", 1)[0] if False else doc_html
-    record = {
-        "path": path,
-        "title": title_of(doc_html),
-        "status": status_line(doc_html),
-        "timeline": timeline(doc_html),
-        "provisions": split_provisions(doc_html),
-    }
+    url = provisions_url(path, ids) if ids else whole_url(path)
+    sources.fetch(url, refresh=refresh)
+    pages = _pages(path)
+    if url not in pages:
+        pages.append(url)
+        _pages_file(path).write_text(json.dumps(pages, indent=1), encoding="utf-8")
+    return rebuild(path)
+
+
+def rebuild(path: str) -> dict:
+    """Assemble the record of a document from every page of it in the cache and save it under .cache/sso/."""
+    texts = []
+    for url in _pages(path):
+        raw = sources.cache_path(url)
+        if raw.exists() and raw.stat().st_size > 0:
+            texts.append(raw.read_text(encoding="utf-8", errors="replace"))
+    first = texts[0] if texts else ""
+    provisions: dict[str, dict] = {}
+    for t in texts:
+        for pid, p in split_provisions(t).items():
+            provisions.setdefault(pid, p)
+    record = {"path": path, "title": title_of(first), "status": status_line(first), "timeline": timeline(first),
+              "toc": toc(first), "provisions": provisions}
     (STORE / (slug(path) + ".json")).write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
     return record
+
+
+def store_document(path: str, refresh: bool = False) -> dict:
+    """Fetch the whole-document page (if not cached) and return the record."""
+    return request(path, None, refresh=refresh)
 
 
 def load_document(path: str) -> dict | None:
     f = STORE / (slug(path) + ".json")
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
-
-
-def sl_listing(act_path: str, refresh: bool = False) -> list[tuple[str, str]]:
-    """(path, title) of each piece of current subsidiary legislation listed under an Act."""
-    page = sources.fetch(doc_url(act_path) + "?ViewType=Sl", refresh=refresh).read_text(encoding="utf-8", errors="replace")
-    out, seen = [], set()
-    for href, label in re.findall(r'href="/(SL/[^"?#]+)[^"]*"[^>]*>\s*([^<]{4,200})<', page):
-        if href not in seen:
-            seen.add(href)
-            out.append((href, sources.norm(html.unescape(label))))
-    return out

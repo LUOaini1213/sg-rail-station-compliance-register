@@ -50,6 +50,9 @@ def test_numbers_and_traceability():
     problems = register.validate([row], [], [])
     assert any("penalty contains ['20000']" in p for p in problems)
     assert register.untraceable_numbers(ob(frequency="Every 5 years"), []) == {"frequency": {"5"}}
+    assert register.without_citations("Offence under s 35(4); see reg 8 and ss 107, Schedule 2").split() == ["Offence", "under", ";", "see", "and", ","]
+    assert register.untraceable_numbers(ob(penalty="Offence under s 35(4): fine not exceeding $10,000 (s 107)"), []) == {}
+    assert register.untraceable_numbers(ob(penalty="Offence under s 35(4): fine not exceeding $30,000"), []) == {"penalty": {"30000"}}
     assert register.untraceable_numbers(ob(lead_time=register.NOT_STATED, penalty=register.NOT_STATED), []) == {}
 
 

@@ -51,13 +51,21 @@ def numbers(text: str) -> set[str]:
     return out
 
 
+CITATION = r"\b(?:ss?|regs?|regulations?|sections?|paragraphs?|para|Schedule|Part)\.?\s*\d+[A-Z]*(?:\(\w+\))*"
+
+
+def without_citations(text: str) -> str:
+    """Drop references such as "s 35(4)" or "reg 8" so that provision numbers are not read as quantities."""
+    return re.sub(CITATION, " ", text)
+
+
 def untraceable_numbers(row: dict, evidence: list[dict]) -> dict[str, set[str]]:
     """Numbers in the frequency, lead-time and penalty fields that appear in none of the row's quotations."""
     quotes = [row["quote"]] + [e["quote"] for e in evidence if e["obligation_id"] == row["id"]]
     known = set().union(*(numbers(q) for q in quotes)) if quotes else set()
     out = {}
     for field in ("frequency", "lead_time", "penalty"):
-        missing = numbers(row[field]) - known
+        missing = numbers(without_citations(row[field])) - known
         if missing:
             out[field] = missing
     return out

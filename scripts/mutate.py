@@ -96,7 +96,8 @@ MUTANTS = [
     (SRC, "delay = SSO_DELAY_S if is_sso(url) else OTHER_DELAY_S", "delay = OTHER_DELAY_S"),
     (SRC, "    if host(url) in NO_SCRIPT_HOSTS:", "    if False:"),
     # register checks
-    (REG, "missing = numbers(row[field]) - known", "missing = set()"),
+    (REG, "missing = numbers(without_citations(row[field])) - known", "missing = set()"),
+    (REG, 'return re.sub(CITATION, " ", text)', "return text"),
     (REG, 't = text.lower().replace(",", "")', "t = text.lower()"),
     (REG, 'if row["status"] == "VERIFIED" and not row["quote"].strip():', "if False:"),
     (REG, 'elif row["source_url"] != sso.provision_url(row["sso_path"], row["sso_provision"]):', "elif False:"),
