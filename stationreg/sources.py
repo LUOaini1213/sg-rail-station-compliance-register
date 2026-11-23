@@ -28,11 +28,18 @@ SSO_HOST = "sso.agc.gov.sg"
 SSO_WINDOW = (3, 7)          # hours, Singapore time: [3, 7)
 SSO_DELAY_S = 6.0
 OTHER_DELAY_S = 2.0
+# Hosts whose published terms rule out copying pages by an automatic device without written permission.
+# They are never requested by this code; the obligations they administer are sourced from the statutes.
+NO_SCRIPT_HOSTS = {"www.nea.gov.sg": "NEA Terms of Use: no robot, spider or other automatic device to copy pages"}
 INLINE = r"(?i)</?(b|strong|em|i|span|a|u|sup|sub|font|small|mark)(\s[^>]*)?>"
 
 
 class OutsideWindow(RuntimeError):
     """Raised when an SSO page is not cached and the permitted extraction window is closed."""
+
+
+class NotPermitted(RuntimeError):
+    """Raised for a host whose terms of use do not allow pages to be copied by script."""
 
 
 def host(url: str) -> str:
@@ -94,6 +101,8 @@ def _wait(url: str, cache: Path) -> None:
 
 def fetch(url: str, cache: Path = CACHE, refresh: bool = False) -> Path:
     """Return the cached copy of `url`, requesting it first if needed and allowed."""
+    if host(url) in NO_SCRIPT_HOSTS:
+        raise NotPermitted(f"{url}: {NO_SCRIPT_HOSTS[host(url)]}")
     cache.mkdir(parents=True, exist_ok=True)
     raw = cache_path(url, cache)
     if not refresh and raw.exists() and raw.stat().st_size > 0:
