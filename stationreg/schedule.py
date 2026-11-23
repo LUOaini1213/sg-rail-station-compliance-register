@@ -159,7 +159,7 @@ def status(event: Event, today: Date, done: bool = False, escalate_share: float 
         return "UPCOMING"
     window = (event.target_date - event.alert_date).days
     left = (event.target_date - today).days
-    if left < 0 or left <= window * escalate_share:
+    if left <= window * escalate_share:      # also true once the internal target has passed (left < 0)
         return "ESCALATE"
     return "DUE SOON"
 

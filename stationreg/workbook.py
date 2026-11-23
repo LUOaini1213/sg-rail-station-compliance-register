@@ -7,7 +7,6 @@ date on Summary), Workload (monthly counts and hours), Risk (scores, bands, esca
 """
 from __future__ import annotations
 
-import csv
 import datetime as dt
 from pathlib import Path
 
@@ -138,7 +137,7 @@ def build(path: Path = PATH) -> Path:
             cal[f"{col}{i}"].number_format = "yyyy-mm-dd"
         cal[f"J{i}"] = f"=E{i}-Summary!$B$1"
         cal[f"K{i}"] = (f'=IF(I{i}="Y","DONE",IF(Summary!$B$1>E{i},"OVERDUE",IF(Summary!$B$1<G{i},"UPCOMING",'
-                        f'IF(OR(F{i}-Summary!$B$1<0,F{i}-Summary!$B$1<=(F{i}-G{i})*Summary!$B$2),"ESCALATE","DUE SOON"))))')
+                        f'IF(F{i}-Summary!$B$1<=(F{i}-G{i})*Summary!$B$2,"ESCALATE","DUE SOON"))))')
         cal[f"L{i}"] = f"=YEAR(F{i})*100+MONTH(F{i})"
     for label, colour in STATUS_FILL.items():
         cal.conditional_formatting.add(f"K2:K{n_ev + 1}", CellIsRule(operator="equal", formula=[f'"{label}"'],

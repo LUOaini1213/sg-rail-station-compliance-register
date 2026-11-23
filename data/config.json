@@ -1,0 +1,22 @@
+{
+ "label": "ASSUMPTION: every value here is a choice made for this study",
+ "horizon_start": "2027-01-01",
+ "horizon_end": "2027-12-31",
+ "status_date": "2027-06-30",
+ "escalate_share": 0.25,
+ "weekly_capacity_hours": 20,
+ "max_out_of_service_share": 0.5,
+ "stagger_step_days": 14,
+ "band_cuts": [4, 9, 14],
+ "top_n": 5,
+ "perturbation_sims": 20000,
+ "perturbation_p_shift": 0.25,
+ "seed": 20261124,
+ "montecarlo": {
+  "n_sims": 20000,
+  "base_miss_probability": 0.01,
+  "reference_alert_days": 30,
+  "load_weight": 1.0,
+  "longer_alert_factor": 2.0
+ }
+}

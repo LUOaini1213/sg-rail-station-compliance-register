@@ -1,0 +1,29 @@
+{
+ "label": "ASSUMPTION: scales written by the author for this study; they are not the scales of any organisation",
+ "likelihood": {
+  "1": {"name": "Rare", "meaning": "Not expected in 20 years of operation"},
+  "2": {"name": "Unlikely", "meaning": "Could happen once in 5 to 20 years"},
+  "3": {"name": "Possible", "meaning": "Could happen once in 1 to 5 years"},
+  "4": {"name": "Likely", "meaning": "Expected about once a year"},
+  "5": {"name": "Almost certain", "meaning": "Expected several times a year"}
+ },
+ "consequence": {
+  "1": {"name": "Minor", "regulatory": "Lapse corrected internally, no contact from a regulator", "safety": "No injury", "service": "No effect on passengers"},
+  "2": {"name": "Moderate", "regulatory": "Written warning, advisory or composition fine", "safety": "First-aid injury", "service": "One facility out of use for hours"},
+  "3": {"name": "Serious", "regulatory": "Prosecution started, or an order to stop using one asset", "safety": "Injury needing medical leave", "service": "A group of lifts or escalators out of use for days"},
+  "4": {"name": "Major", "regulatory": "Conviction with a fine near the statutory maximum, or a permit suspended", "safety": "Serious injury", "service": "Part of the station closed"},
+  "5": {"name": "Severe", "regulatory": "Loss of a certificate or licence the building needs to stay open, or custodial exposure for an individual", "safety": "Fatality", "service": "Station closed"}
+ },
+ "consequence_rule": "Rate the worst credible outcome across the three columns",
+ "score": "likelihood x consequence",
+ "bands": {"Low": "1 to 4", "Medium": "5 to 9", "High": "10 to 14", "Extreme": "15 to 25"},
+ "escalation": {
+  "Low": "Risk owner, annual review",
+  "Medium": "Risk owner, quarterly review",
+  "High": "Head of division, within the month",
+  "Extreme": "Senior management, at once",
+  "override": "Any residual consequence of 5 goes to senior management whatever the likelihood"
+ },
+ "inherent": "Rating if the listed controls did not exist",
+ "residual": "Rating with the listed controls working as described"
+}
