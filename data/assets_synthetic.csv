@@ -1,0 +1,39 @@
+asset_id,asset_type,description,anchor_date,zone
+BLD-01,building,Station building: date of the temporary occupation permit,2026-09-01,
+FC-01,fire_certificate,Fire certificate for the station building: first day of validity,2026-10-01,
+EI-01,electrical_installation,High-voltage intake and distribution: first day of the installation licence,2026-08-17,
+L01,lift,Passenger lift 1: first day of the permit to operate,2026-09-14,street to concourse
+L02,lift,Passenger lift 2: first day of the permit to operate,2026-09-14,street to concourse
+L03,lift,Passenger lift 3: first day of the permit to operate,2026-09-14,concourse to platform (north)
+L04,lift,Passenger lift 4: first day of the permit to operate,2026-09-14,concourse to platform (north)
+L05,lift,Passenger lift 5: first day of the permit to operate,2026-09-21,concourse to platform (north)
+L06,lift,Passenger lift 6: first day of the permit to operate,2026-09-21,concourse to platform (south)
+L07,lift,Passenger lift 7: first day of the permit to operate,2026-09-21,concourse to platform (south)
+L08,lift,Passenger lift 8: first day of the permit to operate,2026-09-21,concourse to platform (south)
+E01,escalator,Escalator 1: first day of the permit to operate,2026-09-14,street to concourse
+E02,escalator,Escalator 2: first day of the permit to operate,2026-09-14,street to concourse
+E03,escalator,Escalator 3: first day of the permit to operate,2026-09-14,street to concourse
+E04,escalator,Escalator 4: first day of the permit to operate,2026-09-14,street to concourse
+E05,escalator,Escalator 5: first day of the permit to operate,2026-09-14,concourse to platform (north)
+E06,escalator,Escalator 6: first day of the permit to operate,2026-09-14,concourse to platform (north)
+E07,escalator,Escalator 7: first day of the permit to operate,2026-09-14,concourse to platform (north)
+E08,escalator,Escalator 8: first day of the permit to operate,2026-09-14,concourse to platform (north)
+E09,escalator,Escalator 9: first day of the permit to operate,2026-09-28,concourse to platform (north)
+E10,escalator,Escalator 10: first day of the permit to operate,2026-09-28,concourse to platform (north)
+E11,escalator,Escalator 11: first day of the permit to operate,2026-09-28,concourse to platform (south)
+E12,escalator,Escalator 12: first day of the permit to operate,2026-09-28,concourse to platform (south)
+E13,escalator,Escalator 13: first day of the permit to operate,2026-09-28,concourse to platform (south)
+E14,escalator,Escalator 14: first day of the permit to operate,2026-09-28,concourse to platform (south)
+E15,escalator,Escalator 15: first day of the permit to operate,2026-09-28,concourse to platform (south)
+E16,escalator,Escalator 16: first day of the permit to operate,2026-09-28,concourse to platform (south)
+CT-01,cooling_tower,Cooling tower 1: date of registration,2026-08-03,roof plant
+CT-02,cooling_tower,Cooling tower 2: date of registration,2026-08-03,roof plant
+CT-03,cooling_tower,Cooling tower 3: date of registration,2026-08-03,roof plant
+WT-01,water_tank,Potable water storage tank 1: date of last certification,2026-10-15,tank room
+WT-02,water_tank,Potable water storage tank 2: date of last certification,2026-10-15,tank room
+PV-01,pressure_vessel,Air receiver 1: date of last examination,2026-07-01,plant room
+PV-02,pressure_vessel,Air receiver 2: date of last examination,2026-07-01,plant room
+LE-01,lifting_equipment,Maintenance hoist 1: date of last examination,2026-07-15,plant room
+LE-02,lifting_equipment,Maintenance hoist 2: date of last examination,2026-08-14,plant room
+GEN-01,fuel_store,Diesel store for the standby generator: first day of the storage licence,2026-09-01,plant room
+SITE-01,site,The station as a whole (fixed-date returns and site-wide duties),2026-09-01,
