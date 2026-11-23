@@ -14,7 +14,7 @@
  "seed": 20261124,
  "montecarlo": {
   "n_sims": 20000,
-  "base_miss_probability": 0.01,
+  "base_miss_probability": 0.003,
   "reference_alert_days": 30,
   "load_weight": 1.0,
   "longer_alert_factor": 2.0

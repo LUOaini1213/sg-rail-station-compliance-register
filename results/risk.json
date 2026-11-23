@@ -1,0 +1,730 @@
+{
+ "n_risks": 22,
+ "band_cuts": [
+  4,
+  9,
+  14
+ ],
+ "top_n": 5,
+ "residual_band_counts": {
+  "Medium": 17,
+  "High": 2,
+  "Low": 3
+ },
+ "inherent_band_counts": {
+  "High": 10,
+  "Extreme": 4,
+  "Medium": 8
+ },
+ "ranking_residual": [
+  "R08",
+  "R21",
+  "R05",
+  "R01",
+  "R06",
+  "R12",
+  "R14",
+  "R18",
+  "R03",
+  "R07",
+  "R09",
+  "R10",
+  "R16",
+  "R22",
+  "R15",
+  "R17",
+  "R02",
+  "R04",
+  "R13",
+  "R19",
+  "R11",
+  "R20"
+ ],
+ "ranking_inherent": [
+  "R08",
+  "R18",
+  "R21",
+  "R02",
+  "R01",
+  "R06",
+  "R12",
+  "R14",
+  "R05",
+  "R07",
+  "R09",
+  "R17",
+  "R04",
+  "R13",
+  "R03",
+  "R10",
+  "R11",
+  "R16",
+  "R22",
+  "R19",
+  "R15",
+  "R20"
+ ],
+ "rows": [
+  {
+   "id": "R01",
+   "title": "A lift or escalator runs without a valid permit to operate",
+   "category": "Permits and licences",
+   "owner_role": "Facilities manager (vertical transport)",
+   "inherent": [
+    3,
+    4
+   ],
+   "inherent_score": 12,
+   "inherent_band": "High",
+   "residual": [
+    2,
+    4
+   ],
+   "residual_score": 8,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R02",
+   "title": "The fire certificate lapses or the yearly inspection certification is missed",
+   "category": "Permits and licences",
+   "owner_role": "Fire safety manager",
+   "inherent": [
+    3,
+    5
+   ],
+   "inherent_score": 15,
+   "inherent_band": "Extreme",
+   "residual": [
+    1,
+    5
+   ],
+   "residual_score": 5,
+   "residual_band": "Medium",
+   "escalation": "Senior management, at once"
+  },
+  {
+   "id": "R03",
+   "title": "The fire safety manager post is vacant longer than allowed",
+   "category": "People and appointments",
+   "owner_role": "Station manager",
+   "inherent": [
+    3,
+    3
+   ],
+   "inherent_score": 9,
+   "inherent_band": "Medium",
+   "residual": [
+    2,
+    3
+   ],
+   "residual_score": 6,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R04",
+   "title": "The electrical installation is operated without a current licence or licensed worker",
+   "category": "Permits and licences",
+   "owner_role": "Engineering manager (electrical)",
+   "inherent": [
+    2,
+    5
+   ],
+   "inherent_score": 10,
+   "inherent_band": "High",
+   "residual": [
+    1,
+    5
+   ],
+   "residual_score": 5,
+   "residual_band": "Medium",
+   "escalation": "Senior management, at once"
+  },
+  {
+   "id": "R05",
+   "title": "Cooling-tower water fails a bacterial limit or results are submitted late",
+   "category": "Environmental health",
+   "owner_role": "Facilities manager (mechanical)",
+   "inherent": [
+    4,
+    3
+   ],
+   "inherent_score": 12,
+   "inherent_band": "High",
+   "residual": [
+    3,
+    3
+   ],
+   "residual_score": 9,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R06",
+   "title": "A reportable incident is not notified within the statutory hours or days",
+   "category": "Incident reporting",
+   "owner_role": "Duty station manager",
+   "inherent": [
+    3,
+    4
+   ],
+   "inherent_score": 12,
+   "inherent_band": "High",
+   "residual": [
+    2,
+    4
+   ],
+   "residual_score": 8,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R07",
+   "title": "A change in the law takes effect without the register being updated",
+   "category": "Regulatory change",
+   "owner_role": "Risk and compliance manager",
+   "inherent": [
+    4,
+    3
+   ],
+   "inherent_score": 12,
+   "inherent_band": "High",
+   "residual": [
+    2,
+    3
+   ],
+   "residual_score": 6,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R08",
+   "title": "A duty falls between the infrastructure owner, the operator and a contractor",
+   "category": "Governance",
+   "owner_role": "Head of division",
+   "inherent": [
+    4,
+    4
+   ],
+   "inherent_score": 16,
+   "inherent_band": "Extreme",
+   "residual": [
+    3,
+    4
+   ],
+   "residual_score": 12,
+   "residual_band": "High",
+   "escalation": "Head of division, within the month"
+  },
+  {
+   "id": "R09",
+   "title": "Renewals bunch in a few weeks and several lifts are out of service together",
+   "category": "Workload",
+   "owner_role": "Risk and compliance manager",
+   "inherent": [
+    4,
+    3
+   ],
+   "inherent_score": 12,
+   "inherent_band": "High",
+   "residual": [
+    2,
+    3
+   ],
+   "residual_score": 6,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R10",
+   "title": "A required licensed professional is not available when needed",
+   "category": "People and appointments",
+   "owner_role": "Contracts manager",
+   "inherent": [
+    3,
+    3
+   ],
+   "inherent_score": 9,
+   "inherent_band": "Medium",
+   "residual": [
+    2,
+    3
+   ],
+   "residual_score": 6,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R11",
+   "title": "Statutory records cannot be produced when a regulator asks",
+   "category": "Records",
+   "owner_role": "Facilities manager",
+   "inherent": [
+    3,
+    3
+   ],
+   "inherent_score": 9,
+   "inherent_band": "Medium",
+   "residual": [
+    2,
+    2
+   ],
+   "residual_score": 4,
+   "residual_band": "Low",
+   "escalation": "Risk owner, annual review"
+  },
+  {
+   "id": "R12",
+   "title": "Personal data from cameras or access systems is disclosed or lost",
+   "category": "Data protection",
+   "owner_role": "Data protection officer",
+   "inherent": [
+    3,
+    4
+   ],
+   "inherent_score": 12,
+   "inherent_band": "High",
+   "residual": [
+    2,
+    4
+   ],
+   "residual_score": 8,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R13",
+   "title": "A security requirement for a protected or designated area is breached",
+   "category": "Security",
+   "owner_role": "Security manager",
+   "inherent": [
+    2,
+    5
+   ],
+   "inherent_score": 10,
+   "inherent_band": "High",
+   "residual": [
+    1,
+    5
+   ],
+   "residual_score": 5,
+   "residual_band": "Medium",
+   "escalation": "Senior management, at once"
+  },
+  {
+   "id": "R14",
+   "title": "Facility work is carried out in an area used by officers of the other country without the agreed coordination",
+   "category": "Cross-border interface",
+   "owner_role": "Head of division",
+   "inherent": [
+    3,
+    4
+   ],
+   "inherent_score": 12,
+   "inherent_band": "High",
+   "residual": [
+    2,
+    4
+   ],
+   "residual_score": 8,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R15",
+   "title": "Mosquito breeding or pests are found in back-of-house areas",
+   "category": "Environmental health",
+   "owner_role": "Facilities manager (environment)",
+   "inherent": [
+    4,
+    2
+   ],
+   "inherent_score": 8,
+   "inherent_band": "Medium",
+   "residual": [
+    3,
+    2
+   ],
+   "residual_score": 6,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R16",
+   "title": "Used water is discharged without approval or outside its limits",
+   "category": "Environmental health",
+   "owner_role": "Facilities manager (mechanical)",
+   "inherent": [
+    3,
+    3
+   ],
+   "inherent_score": 9,
+   "inherent_band": "Medium",
+   "residual": [
+    2,
+    3
+   ],
+   "residual_score": 6,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R17",
+   "title": "Step-free access is lost while a lift is out of service",
+   "category": "Accessibility",
+   "owner_role": "Station manager",
+   "inherent": [
+    4,
+    3
+   ],
+   "inherent_score": 12,
+   "inherent_band": "High",
+   "residual": [
+    3,
+    2
+   ],
+   "residual_score": 6,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R18",
+   "title": "The compliance register itself is wrong or stale",
+   "category": "Governance",
+   "owner_role": "Risk and compliance manager",
+   "inherent": [
+    4,
+    4
+   ],
+   "inherent_score": 16,
+   "inherent_band": "Extreme",
+   "residual": [
+    2,
+    4
+   ],
+   "residual_score": 8,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  },
+  {
+   "id": "R19",
+   "title": "A periodic structural or facade inspection notice is not acted on in time",
+   "category": "Inspections",
+   "owner_role": "Engineering manager (civil)",
+   "inherent": [
+    2,
+    4
+   ],
+   "inherent_score": 8,
+   "inherent_band": "Medium",
+   "residual": [
+    1,
+    4
+   ],
+   "residual_score": 4,
+   "residual_band": "Low",
+   "escalation": "Risk owner, annual review"
+  },
+  {
+   "id": "R20",
+   "title": "A reporting threshold is crossed without anyone noticing",
+   "category": "Thresholds",
+   "owner_role": "Sustainability lead",
+   "inherent": [
+    3,
+    2
+   ],
+   "inherent_score": 6,
+   "inherent_band": "Medium",
+   "residual": [
+    2,
+    2
+   ],
+   "residual_score": 4,
+   "residual_band": "Low",
+   "escalation": "Risk owner, annual review"
+  },
+  {
+   "id": "R21",
+   "title": "A worker is injured during maintenance and the report is late",
+   "category": "Safety",
+   "owner_role": "Workplace safety and health officer",
+   "inherent": [
+    4,
+    4
+   ],
+   "inherent_score": 16,
+   "inherent_band": "Extreme",
+   "residual": [
+    3,
+    4
+   ],
+   "residual_score": 12,
+   "residual_band": "High",
+   "escalation": "Head of division, within the month"
+  },
+  {
+   "id": "R22",
+   "title": "A breach by a tenant is attributed to the station occupier",
+   "category": "Tenants",
+   "owner_role": "Commercial manager",
+   "inherent": [
+    3,
+    3
+   ],
+   "inherent_score": 9,
+   "inherent_band": "Medium",
+   "residual": [
+    2,
+    3
+   ],
+   "residual_score": 6,
+   "residual_band": "Medium",
+   "escalation": "Risk owner, quarterly review"
+  }
+ ],
+ "method_sensitivity": {
+  "baseline": [
+   "R08",
+   "R21",
+   "R05",
+   "R01",
+   "R06",
+   "R12",
+   "R14",
+   "R18",
+   "R03",
+   "R07",
+   "R09",
+   "R10",
+   "R16",
+   "R22",
+   "R15",
+   "R17",
+   "R02",
+   "R04",
+   "R13",
+   "R19",
+   "R11",
+   "R20"
+  ],
+  "top_n": 5,
+  "methods": {
+   "additive": {
+    "order": [
+     "R08",
+     "R21",
+     "R02",
+     "R04",
+     "R13",
+     "R01",
+     "R06",
+     "R12",
+     "R14",
+     "R18",
+     "R05",
+     "R19",
+     "R03",
+     "R07",
+     "R09",
+     "R10",
+     "R16",
+     "R22",
+     "R15",
+     "R17",
+     "R11",
+     "R20"
+    ],
+    "kendall_tau": 0.524,
+    "top_n_entered": [
+     "R02",
+     "R04",
+     "R13"
+    ],
+    "top_n_left": [
+     "R01",
+     "R05",
+     "R06"
+    ],
+    "largest_rise": [
+     "R13",
+     14
+    ],
+    "largest_fall": [
+     "R05",
+     -8
+    ]
+   },
+   "consequence_squared": {
+    "order": [
+     "R08",
+     "R21",
+     "R01",
+     "R06",
+     "R12",
+     "R14",
+     "R18",
+     "R05",
+     "R02",
+     "R04",
+     "R13",
+     "R03",
+     "R07",
+     "R09",
+     "R10",
+     "R16",
+     "R22",
+     "R19",
+     "R15",
+     "R17",
+     "R11",
+     "R20"
+    ],
+    "kendall_tau": 0.732,
+    "top_n_entered": [
+     "R12"
+    ],
+    "top_n_left": [
+     "R05"
+    ],
+    "largest_rise": [
+     "R13",
+     8
+    ],
+    "largest_fall": [
+     "R05",
+     -5
+    ]
+   },
+   "consequence_first": {
+    "order": [
+     "R02",
+     "R04",
+     "R13",
+     "R08",
+     "R21",
+     "R01",
+     "R06",
+     "R12",
+     "R14",
+     "R18",
+     "R19",
+     "R05",
+     "R03",
+     "R07",
+     "R09",
+     "R10",
+     "R16",
+     "R22",
+     "R15",
+     "R17",
+     "R11",
+     "R20"
+    ],
+    "kendall_tau": 0.463,
+    "top_n_entered": [
+     "R02",
+     "R04",
+     "R13"
+    ],
+    "top_n_left": [
+     "R01",
+     "R05",
+     "R06"
+    ],
+    "largest_rise": [
+     "R13",
+     16
+    ],
+    "largest_fall": [
+     "R05",
+     -9
+    ]
+   }
+  }
+ },
+ "rating_perturbation": {
+  "n_sims": 20000,
+  "seed": 20261124,
+  "p_shift": 0.25,
+  "top_n": 5,
+  "share_in_top_n": {
+   "R01": 0.3952,
+   "R02": 0.1615,
+   "R03": 0.1497,
+   "R04": 0.1595,
+   "R05": 0.4647,
+   "R06": 0.3513,
+   "R07": 0.133,
+   "R08": 0.7679,
+   "R09": 0.1262,
+   "R10": 0.1108,
+   "R11": 0.0207,
+   "R12": 0.319,
+   "R13": 0.1303,
+   "R14": 0.3066,
+   "R15": 0.0946,
+   "R16": 0.0987,
+   "R17": 0.0863,
+   "R18": 0.2915,
+   "R19": 0.0395,
+   "R20": 0.0136,
+   "R21": 0.6988,
+   "R22": 0.0807
+  },
+  "rank_p05": {
+   "R01": 1,
+   "R02": 3,
+   "R03": 3,
+   "R04": 3,
+   "R05": 1,
+   "R06": 1,
+   "R07": 3,
+   "R08": 1,
+   "R09": 3,
+   "R10": 4,
+   "R11": 8,
+   "R12": 2,
+   "R13": 4,
+   "R14": 2,
+   "R15": 4,
+   "R16": 4,
+   "R17": 4,
+   "R18": 2,
+   "R19": 6,
+   "R20": 8,
+   "R21": 1,
+   "R22": 4
+  },
+  "rank_p95": {
+   "R01": 19,
+   "R02": 18,
+   "R03": 21,
+   "R04": 18,
+   "R05": 16,
+   "R06": 19,
+   "R07": 21,
+   "R08": 10,
+   "R09": 21,
+   "R10": 21,
+   "R11": 22,
+   "R12": 19,
+   "R13": 19,
+   "R14": 19,
+   "R15": 22,
+   "R16": 21,
+   "R17": 22,
+   "R18": 20,
+   "R19": 21,
+   "R20": 22,
+   "R21": 11,
+   "R22": 22
+  }
+ },
+ "escalated_to_senior_management": [
+  "R02",
+  "R04",
+  "R13"
+ ]
+}

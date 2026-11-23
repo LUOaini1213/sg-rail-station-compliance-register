@@ -1,0 +1,382 @@
+rule_id,obligation_id,asset_id,asset_type,task,statutory_date,target_date,alert_date,expiry_date,effort_hours,out_of_service,done,status
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-01-14,2027-01-14,2027-01-07,,0.25,N,Y,DONE
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-01-14,2027-01-14,2027-01-04,,0.5,N,Y,DONE
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-01-14,2027-01-14,2027-01-04,,0.5,N,Y,DONE
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-01-14,2027-01-14,2027-01-04,,0.5,N,Y,DONE
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-01-21,2027-01-21,2027-01-14,,0.25,N,Y,DONE
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-01-21,2027-01-21,2027-01-14,,0.25,N,Y,DONE
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-01-21,2027-01-21,2027-01-14,,0.25,N,Y,DONE
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-01-21,2027-01-21,2027-01-14,,0.25,N,Y,DONE
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-01-28,2027-01-28,2027-01-21,,0.25,N,Y,DONE
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-01-28,2027-01-28,2027-01-21,,0.25,N,Y,DONE
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-01-28,2027-01-28,2027-01-21,,0.25,N,Y,DONE
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-01-28,2027-01-28,2027-01-21,,0.25,N,Y,DONE
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-01-28,2027-01-28,2027-01-21,,0.25,N,Y,DONE
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-01-28,2027-01-28,2027-01-21,,0.25,N,Y,DONE
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-01-28,2027-01-28,2027-01-21,,0.25,N,Y,DONE
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-01-28,2027-01-28,2027-01-21,,0.25,N,Y,DONE
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-02-14,2027-02-12,2027-02-05,,0.25,N,Y,DONE
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-02-14,2027-02-12,2027-02-02,,0.5,N,Y,DONE
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-02-14,2027-02-12,2027-02-02,,0.5,N,Y,DONE
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-02-14,2027-02-12,2027-02-02,,0.5,N,Y,DONE
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-02-21,2027-02-19,2027-02-12,,0.25,N,Y,DONE
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-02-21,2027-02-19,2027-02-12,,0.25,N,Y,DONE
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-02-21,2027-02-19,2027-02-12,,0.25,N,Y,DONE
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-02-21,2027-02-19,2027-02-12,,0.25,N,Y,DONE
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-02-28,2027-02-26,2027-02-19,,0.25,N,Y,DONE
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-02-28,2027-02-26,2027-02-19,,0.25,N,Y,DONE
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-02-28,2027-02-26,2027-02-19,,0.25,N,Y,DONE
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-02-28,2027-02-26,2027-02-19,,0.25,N,Y,DONE
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-02-28,2027-02-26,2027-02-19,,0.25,N,Y,DONE
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-02-28,2027-02-26,2027-02-19,,0.25,N,Y,DONE
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-02-28,2027-02-26,2027-02-19,,0.25,N,Y,DONE
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-02-28,2027-02-26,2027-02-19,,0.25,N,Y,DONE
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-03-14,2027-03-12,2027-03-05,,0.25,N,Y,DONE
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-03-14,2027-03-12,2027-03-02,,0.5,N,Y,DONE
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-03-14,2027-03-12,2027-03-02,,0.5,N,Y,DONE
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-03-14,2027-03-12,2027-03-02,,0.5,N,Y,DONE
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-03-21,2027-03-19,2027-03-12,,0.25,N,Y,DONE
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-03-21,2027-03-19,2027-03-12,,0.25,N,Y,DONE
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-03-21,2027-03-19,2027-03-12,,0.25,N,Y,DONE
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-03-21,2027-03-19,2027-03-12,,0.25,N,Y,DONE
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-03-28,2027-03-25,2027-03-18,,0.25,N,Y,DONE
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-03-28,2027-03-25,2027-03-18,,0.25,N,Y,DONE
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-03-28,2027-03-25,2027-03-18,,0.25,N,Y,DONE
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-03-28,2027-03-25,2027-03-18,,0.25,N,Y,DONE
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-03-28,2027-03-25,2027-03-18,,0.25,N,Y,DONE
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-03-28,2027-03-25,2027-03-18,,0.25,N,Y,DONE
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-03-28,2027-03-25,2027-03-18,,0.25,N,Y,DONE
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-03-28,2027-03-25,2027-03-18,,0.25,N,Y,DONE
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-04-14,2027-04-14,2027-04-07,,0.25,N,Y,DONE
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-04-14,2027-04-14,2027-04-04,,0.5,N,Y,DONE
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-04-14,2027-04-14,2027-04-04,,0.5,N,Y,DONE
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-04-14,2027-04-14,2027-04-04,,0.5,N,Y,DONE
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-04-21,2027-04-21,2027-04-14,,0.25,N,Y,DONE
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-04-21,2027-04-21,2027-04-14,,0.25,N,Y,DONE
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-04-21,2027-04-21,2027-04-14,,0.25,N,Y,DONE
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-04-21,2027-04-21,2027-04-14,,0.25,N,Y,DONE
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-04-28,2027-04-28,2027-04-21,,0.25,N,Y,DONE
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-04-28,2027-04-28,2027-04-21,,0.25,N,Y,DONE
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-04-28,2027-04-28,2027-04-21,,0.25,N,Y,DONE
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-04-28,2027-04-28,2027-04-21,,0.25,N,Y,DONE
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-04-28,2027-04-28,2027-04-21,,0.25,N,Y,DONE
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-04-28,2027-04-28,2027-04-21,,0.25,N,Y,DONE
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-04-28,2027-04-28,2027-04-21,,0.25,N,Y,DONE
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-04-28,2027-04-28,2027-04-21,,0.25,N,Y,DONE
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-05-14,2027-05-14,2027-05-07,,0.25,N,Y,DONE
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-05-14,2027-05-14,2027-05-04,,0.5,N,Y,DONE
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-05-14,2027-05-14,2027-05-04,,0.5,N,Y,DONE
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-05-14,2027-05-14,2027-05-04,,0.5,N,Y,DONE
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-05-21,2027-05-21,2027-05-14,,0.25,N,Y,DONE
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-05-21,2027-05-21,2027-05-14,,0.25,N,Y,DONE
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-05-21,2027-05-21,2027-05-14,,0.25,N,Y,DONE
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-05-21,2027-05-21,2027-05-14,,0.25,N,Y,DONE
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-05-28,2027-05-28,2027-05-21,,0.25,N,Y,DONE
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-05-28,2027-05-28,2027-05-21,,0.25,N,Y,DONE
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-05-28,2027-05-28,2027-05-21,,0.25,N,Y,DONE
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-05-28,2027-05-28,2027-05-21,,0.25,N,Y,DONE
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-05-28,2027-05-28,2027-05-21,,0.25,N,Y,DONE
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-05-28,2027-05-28,2027-05-21,,0.25,N,Y,DONE
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-05-28,2027-05-28,2027-05-21,,0.25,N,Y,DONE
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-05-28,2027-05-28,2027-05-21,,0.25,N,Y,DONE
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-06-14,2027-06-14,2027-06-07,,0.25,N,N,OVERDUE
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-06-14,2027-06-14,2027-06-07,,0.25,N,N,OVERDUE
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-06-14,2027-06-14,2027-06-07,,0.25,N,Y,DONE
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-06-14,2027-06-14,2027-06-04,,0.5,N,Y,DONE
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-06-14,2027-06-14,2027-06-04,,0.5,N,N,OVERDUE
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-06-14,2027-06-14,2027-06-04,,0.5,N,Y,DONE
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-06-21,2027-06-21,2027-06-14,,0.25,N,Y,DONE
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-06-21,2027-06-21,2027-06-14,,0.25,N,Y,DONE
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-06-21,2027-06-21,2027-06-14,,0.25,N,Y,DONE
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-06-21,2027-06-21,2027-06-14,,0.25,N,Y,DONE
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-06-28,2027-06-28,2027-06-21,,0.25,N,Y,DONE
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-06-28,2027-06-28,2027-06-21,,0.25,N,Y,DONE
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-06-28,2027-06-28,2027-06-21,,0.25,N,Y,DONE
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-06-28,2027-06-28,2027-06-21,,0.25,N,Y,DONE
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-06-28,2027-06-28,2027-06-21,,0.25,N,Y,DONE
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-06-28,2027-06-28,2027-06-21,,0.25,N,Y,DONE
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-06-28,2027-06-28,2027-06-21,,0.25,N,Y,DONE
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-06-28,2027-06-28,2027-06-21,,0.25,N,Y,DONE
+C16,OB-030,SITE-01,site,Submit the yearly Water Efficiency Management Plan,2027-06-30,2027-06-30,2027-05-01,,8.0,N,N,ESCALATE
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-07-14,2027-07-14,2027-07-07,,0.25,N,N,UPCOMING
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-07-14,2027-07-14,2027-07-04,,0.5,N,N,UPCOMING
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-07-14,2027-07-14,2027-07-04,,0.5,N,N,UPCOMING
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-07-14,2027-07-14,2027-07-04,,0.5,N,N,UPCOMING
+C03,OB-011,L01,lift,"Yearly examination, inspection and testing of the lift with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C03,OB-011,L02,lift,"Yearly examination, inspection and testing of the lift with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C03,OB-011,L03,lift,"Yearly examination, inspection and testing of the lift with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C03,OB-011,L04,lift,"Yearly examination, inspection and testing of the lift with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C04,OB-011,E01,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C04,OB-011,E02,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C04,OB-011,E03,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C04,OB-011,E04,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C04,OB-011,E05,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C04,OB-011,E06,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C04,OB-011,E07,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C04,OB-011,E08,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-15,2027-07-15,2027-05-16,2027-09-13,3.0,Y,N,ESCALATE
+C13,OB-042,LE-01,lifting_equipment,Examination of the maintenance hoist by an Authorised Examiner,2027-07-15,2027-07-15,2027-06-15,,1.5,N,N,DUE SOON
+C10,OB-024,EI-01,electrical_installation,Renew the electrical installation licence,2027-07-17,2027-07-16,2027-04-17,2027-08-16,3.0,N,N,ESCALATE
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-07-21,2027-07-21,2027-07-14,,0.25,N,N,UPCOMING
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-07-21,2027-07-21,2027-07-14,,0.25,N,N,UPCOMING
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-07-21,2027-07-21,2027-07-14,,0.25,N,N,UPCOMING
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-07-21,2027-07-21,2027-07-14,,0.25,N,N,UPCOMING
+C03,OB-011,L05,lift,"Yearly examination, inspection and testing of the lift with the engineer present",2027-07-22,2027-07-22,2027-05-23,2027-09-20,3.0,Y,N,DUE SOON
+C03,OB-011,L06,lift,"Yearly examination, inspection and testing of the lift with the engineer present",2027-07-22,2027-07-22,2027-05-23,2027-09-20,3.0,Y,N,DUE SOON
+C03,OB-011,L07,lift,"Yearly examination, inspection and testing of the lift with the engineer present",2027-07-22,2027-07-22,2027-05-23,2027-09-20,3.0,Y,N,DUE SOON
+C03,OB-011,L08,lift,"Yearly examination, inspection and testing of the lift with the engineer present",2027-07-22,2027-07-22,2027-05-23,2027-09-20,3.0,Y,N,DUE SOON
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-07-28,2027-07-28,2027-07-21,,0.25,N,N,UPCOMING
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-07-28,2027-07-28,2027-07-21,,0.25,N,N,UPCOMING
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-07-28,2027-07-28,2027-07-21,,0.25,N,N,UPCOMING
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-07-28,2027-07-28,2027-07-21,,0.25,N,N,UPCOMING
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-07-28,2027-07-28,2027-07-21,,0.25,N,N,UPCOMING
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-07-28,2027-07-28,2027-07-21,,0.25,N,N,UPCOMING
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-07-28,2027-07-28,2027-07-21,,0.25,N,N,UPCOMING
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-07-28,2027-07-28,2027-07-21,,0.25,N,N,UPCOMING
+C04,OB-011,E09,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-29,2027-07-29,2027-05-30,2027-09-27,3.0,Y,N,DUE SOON
+C04,OB-011,E10,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-29,2027-07-29,2027-05-30,2027-09-27,3.0,Y,N,DUE SOON
+C04,OB-011,E11,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-29,2027-07-29,2027-05-30,2027-09-27,3.0,Y,N,DUE SOON
+C04,OB-011,E12,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-29,2027-07-29,2027-05-30,2027-09-27,3.0,Y,N,DUE SOON
+C04,OB-011,E13,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-29,2027-07-29,2027-05-30,2027-09-27,3.0,Y,N,DUE SOON
+C04,OB-011,E14,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-29,2027-07-29,2027-05-30,2027-09-27,3.0,Y,N,DUE SOON
+C04,OB-011,E15,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-29,2027-07-29,2027-05-30,2027-09-27,3.0,Y,N,DUE SOON
+C04,OB-011,E16,escalator,"Yearly examination, inspection and testing of the escalator with the engineer present",2027-07-29,2027-07-29,2027-05-30,2027-09-27,3.0,Y,N,DUE SOON
+C13,OB-042,LE-02,lifting_equipment,Examination of the maintenance hoist by an Authorised Examiner,2027-07-30,2027-07-30,2027-06-30,,1.5,N,N,DUE SOON
+C15,OB-008,GEN-01,fuel_store,Renew the storage licence for the diesel store,2027-08-01,2027-07-30,2027-05-31,2027-08-31,2.0,N,N,DUE SOON
+C01,OB-010,L01,lift,Lodge the permit-to-operate renewal for the lift,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C01,OB-010,L02,lift,Lodge the permit-to-operate renewal for the lift,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C01,OB-010,L03,lift,Lodge the permit-to-operate renewal for the lift,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C01,OB-010,L04,lift,Lodge the permit-to-operate renewal for the lift,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C02,OB-010,E01,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C02,OB-010,E02,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C02,OB-010,E03,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C02,OB-010,E04,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C02,OB-010,E05,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C02,OB-010,E06,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C02,OB-010,E07,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C02,OB-010,E08,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-14,2027-08-13,2027-05-15,2027-09-13,1.5,N,N,DUE SOON
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-08-14,2027-08-13,2027-08-06,,0.25,N,N,UPCOMING
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-08-14,2027-08-13,2027-08-03,,0.5,N,N,UPCOMING
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-08-14,2027-08-13,2027-08-03,,0.5,N,N,UPCOMING
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-08-14,2027-08-13,2027-08-03,,0.5,N,N,UPCOMING
+C01,OB-010,L05,lift,Lodge the permit-to-operate renewal for the lift,2027-08-21,2027-08-20,2027-05-22,2027-09-20,1.5,N,N,DUE SOON
+C01,OB-010,L06,lift,Lodge the permit-to-operate renewal for the lift,2027-08-21,2027-08-20,2027-05-22,2027-09-20,1.5,N,N,DUE SOON
+C01,OB-010,L07,lift,Lodge the permit-to-operate renewal for the lift,2027-08-21,2027-08-20,2027-05-22,2027-09-20,1.5,N,N,DUE SOON
+C01,OB-010,L08,lift,Lodge the permit-to-operate renewal for the lift,2027-08-21,2027-08-20,2027-05-22,2027-09-20,1.5,N,N,DUE SOON
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-08-21,2027-08-20,2027-08-13,,0.25,N,N,UPCOMING
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-08-21,2027-08-20,2027-08-13,,0.25,N,N,UPCOMING
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-08-21,2027-08-20,2027-08-13,,0.25,N,N,UPCOMING
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-08-21,2027-08-20,2027-08-13,,0.25,N,N,UPCOMING
+C02,OB-010,E09,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-28,2027-08-27,2027-05-29,2027-09-27,1.5,N,N,DUE SOON
+C02,OB-010,E10,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-28,2027-08-27,2027-05-29,2027-09-27,1.5,N,N,DUE SOON
+C02,OB-010,E11,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-28,2027-08-27,2027-05-29,2027-09-27,1.5,N,N,DUE SOON
+C02,OB-010,E12,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-28,2027-08-27,2027-05-29,2027-09-27,1.5,N,N,DUE SOON
+C02,OB-010,E13,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-28,2027-08-27,2027-05-29,2027-09-27,1.5,N,N,DUE SOON
+C02,OB-010,E14,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-28,2027-08-27,2027-05-29,2027-09-27,1.5,N,N,DUE SOON
+C02,OB-010,E15,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-28,2027-08-27,2027-05-29,2027-09-27,1.5,N,N,DUE SOON
+C02,OB-010,E16,escalator,Lodge the permit-to-operate renewal for the escalator,2027-08-28,2027-08-27,2027-05-29,2027-09-27,1.5,N,N,DUE SOON
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-08-28,2027-08-27,2027-08-20,,0.25,N,N,UPCOMING
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-08-28,2027-08-27,2027-08-20,,0.25,N,N,UPCOMING
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-08-28,2027-08-27,2027-08-20,,0.25,N,N,UPCOMING
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-08-28,2027-08-27,2027-08-20,,0.25,N,N,UPCOMING
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-08-28,2027-08-27,2027-08-20,,0.25,N,N,UPCOMING
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-08-28,2027-08-27,2027-08-20,,0.25,N,N,UPCOMING
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-08-28,2027-08-27,2027-08-20,,0.25,N,N,UPCOMING
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-08-28,2027-08-27,2027-08-20,,0.25,N,N,UPCOMING
+C09,OB-003,SITE-01,site,Yearly evacuation drill under the Emergency Response Plan,2027-09-01,2027-09-01,2027-07-03,,6.0,N,N,UPCOMING
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-09-14,2027-09-14,2027-09-07,,0.25,N,N,UPCOMING
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-09-14,2027-09-14,2027-09-04,,0.5,N,N,UPCOMING
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-09-14,2027-09-14,2027-09-04,,0.5,N,N,UPCOMING
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-09-14,2027-09-14,2027-09-04,,0.5,N,N,UPCOMING
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-09-21,2027-09-21,2027-09-14,,0.25,N,N,UPCOMING
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-09-21,2027-09-21,2027-09-14,,0.25,N,N,UPCOMING
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-09-21,2027-09-21,2027-09-14,,0.25,N,N,UPCOMING
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-09-21,2027-09-21,2027-09-14,,0.25,N,N,UPCOMING
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-09-28,2027-09-28,2027-09-21,,0.25,N,N,UPCOMING
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-09-28,2027-09-28,2027-09-21,,0.25,N,N,UPCOMING
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-09-28,2027-09-28,2027-09-21,,0.25,N,N,UPCOMING
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-09-28,2027-09-28,2027-09-21,,0.25,N,N,UPCOMING
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-09-28,2027-09-28,2027-09-21,,0.25,N,N,UPCOMING
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-09-28,2027-09-28,2027-09-21,,0.25,N,N,UPCOMING
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-09-28,2027-09-28,2027-09-21,,0.25,N,N,UPCOMING
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-09-28,2027-09-28,2027-09-21,,0.25,N,N,UPCOMING
+C08,OB-002,FC-01,fire_certificate,Yearly Professional Engineer inspection of fire safety systems and submission of the certificate form,2027-10-01,2027-10-01,2027-06-03,,8.0,N,N,DUE SOON
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-10-14,2027-10-14,2027-10-07,,0.25,N,N,UPCOMING
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-10-14,2027-10-14,2027-10-04,,0.5,N,N,UPCOMING
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-10-14,2027-10-14,2027-10-04,,0.5,N,N,UPCOMING
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-10-14,2027-10-14,2027-10-04,,0.5,N,N,UPCOMING
+C12,OB-029,WT-01,water_tank,Yearly certification of the water storage tank by a licensed plumber,2027-10-15,2027-10-15,2027-08-16,,2.0,N,N,UPCOMING
+C12,OB-029,WT-02,water_tank,Yearly certification of the water storage tank by a licensed plumber,2027-10-15,2027-10-15,2027-08-16,,2.0,N,N,UPCOMING
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-10-21,2027-10-21,2027-10-14,,0.25,N,N,UPCOMING
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-10-21,2027-10-21,2027-10-14,,0.25,N,N,UPCOMING
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-10-21,2027-10-21,2027-10-14,,0.25,N,N,UPCOMING
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-10-21,2027-10-21,2027-10-14,,0.25,N,N,UPCOMING
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-10-28,2027-10-27,2027-10-20,,0.25,N,N,UPCOMING
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-10-28,2027-10-27,2027-10-20,,0.25,N,N,UPCOMING
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-10-28,2027-10-27,2027-10-20,,0.25,N,N,UPCOMING
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-10-28,2027-10-27,2027-10-20,,0.25,N,N,UPCOMING
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-10-28,2027-10-27,2027-10-20,,0.25,N,N,UPCOMING
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-10-28,2027-10-27,2027-10-20,,0.25,N,N,UPCOMING
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-10-28,2027-10-27,2027-10-20,,0.25,N,N,UPCOMING
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-10-28,2027-10-27,2027-10-20,,0.25,N,N,UPCOMING
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-11-14,2027-11-12,2027-11-05,,0.25,N,N,UPCOMING
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-11-14,2027-11-12,2027-11-02,,0.5,N,N,UPCOMING
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-11-14,2027-11-12,2027-11-02,,0.5,N,N,UPCOMING
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-11-14,2027-11-12,2027-11-02,,0.5,N,N,UPCOMING
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-11-21,2027-11-19,2027-11-12,,0.25,N,N,UPCOMING
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-11-21,2027-11-19,2027-11-12,,0.25,N,N,UPCOMING
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-11-21,2027-11-19,2027-11-12,,0.25,N,N,UPCOMING
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-11-21,2027-11-19,2027-11-12,,0.25,N,N,UPCOMING
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-11-28,2027-11-26,2027-11-19,,0.25,N,N,UPCOMING
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-11-28,2027-11-26,2027-11-19,,0.25,N,N,UPCOMING
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-11-28,2027-11-26,2027-11-19,,0.25,N,N,UPCOMING
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-11-28,2027-11-26,2027-11-19,,0.25,N,N,UPCOMING
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-11-28,2027-11-26,2027-11-19,,0.25,N,N,UPCOMING
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-11-28,2027-11-26,2027-11-19,,0.25,N,N,UPCOMING
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-11-28,2027-11-26,2027-11-19,,0.25,N,N,UPCOMING
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-11-28,2027-11-26,2027-11-19,,0.25,N,N,UPCOMING
+C05,OB-012,L01,lift,Check the monthly maintenance record for the lift,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C05,OB-012,L02,lift,Check the monthly maintenance record for the lift,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C05,OB-012,L03,lift,Check the monthly maintenance record for the lift,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C05,OB-012,L04,lift,Check the monthly maintenance record for the lift,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C06,OB-012,E01,escalator,Check the monthly maintenance record for the escalator,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C06,OB-012,E02,escalator,Check the monthly maintenance record for the escalator,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C06,OB-012,E03,escalator,Check the monthly maintenance record for the escalator,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C06,OB-012,E04,escalator,Check the monthly maintenance record for the escalator,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C06,OB-012,E05,escalator,Check the monthly maintenance record for the escalator,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C06,OB-012,E06,escalator,Check the monthly maintenance record for the escalator,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C06,OB-012,E07,escalator,Check the monthly maintenance record for the escalator,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C06,OB-012,E08,escalator,Check the monthly maintenance record for the escalator,2027-12-14,2027-12-14,2027-12-07,,0.25,N,N,UPCOMING
+C11,OB-023,CT-01,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-12-14,2027-12-14,2027-12-04,,0.5,N,N,UPCOMING
+C11,OB-023,CT-02,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-12-14,2027-12-14,2027-12-04,,0.5,N,N,UPCOMING
+C11,OB-023,CT-03,cooling_tower,Submit the cooling-tower water test results for the previous month,2027-12-14,2027-12-14,2027-12-04,,0.5,N,N,UPCOMING
+C05,OB-012,L05,lift,Check the monthly maintenance record for the lift,2027-12-21,2027-12-21,2027-12-14,,0.25,N,N,UPCOMING
+C05,OB-012,L06,lift,Check the monthly maintenance record for the lift,2027-12-21,2027-12-21,2027-12-14,,0.25,N,N,UPCOMING
+C05,OB-012,L07,lift,Check the monthly maintenance record for the lift,2027-12-21,2027-12-21,2027-12-14,,0.25,N,N,UPCOMING
+C05,OB-012,L08,lift,Check the monthly maintenance record for the lift,2027-12-21,2027-12-21,2027-12-14,,0.25,N,N,UPCOMING
+C06,OB-012,E09,escalator,Check the monthly maintenance record for the escalator,2027-12-28,2027-12-28,2027-12-21,,0.25,N,N,UPCOMING
+C06,OB-012,E10,escalator,Check the monthly maintenance record for the escalator,2027-12-28,2027-12-28,2027-12-21,,0.25,N,N,UPCOMING
+C06,OB-012,E11,escalator,Check the monthly maintenance record for the escalator,2027-12-28,2027-12-28,2027-12-21,,0.25,N,N,UPCOMING
+C06,OB-012,E12,escalator,Check the monthly maintenance record for the escalator,2027-12-28,2027-12-28,2027-12-21,,0.25,N,N,UPCOMING
+C06,OB-012,E13,escalator,Check the monthly maintenance record for the escalator,2027-12-28,2027-12-28,2027-12-21,,0.25,N,N,UPCOMING
+C06,OB-012,E14,escalator,Check the monthly maintenance record for the escalator,2027-12-28,2027-12-28,2027-12-21,,0.25,N,N,UPCOMING
+C06,OB-012,E15,escalator,Check the monthly maintenance record for the escalator,2027-12-28,2027-12-28,2027-12-21,,0.25,N,N,UPCOMING
+C06,OB-012,E16,escalator,Check the monthly maintenance record for the escalator,2027-12-28,2027-12-28,2027-12-21,,0.25,N,N,UPCOMING

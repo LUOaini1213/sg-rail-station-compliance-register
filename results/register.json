@@ -1,0 +1,84 @@
+{
+ "n_obligations": 58,
+ "by_status": {
+  "UNVERIFIED": 16,
+  "VERIFIED": 42
+ },
+ "by_applicability": {
+  "APPLIES": 12,
+  "DEPENDS ON FACTS": 30,
+  "LIKELY": 16
+ },
+ "by_domain": {
+  "Accessibility": 1,
+  "Building structure and facade": 3,
+  "Communications and signage": 2,
+  "Cooling and ventilation": 2,
+  "Cross-border arrangements": 4,
+  "Electrical": 2,
+  "Energy and sustainability": 5,
+  "Environmental health": 2,
+  "Fire safety": 9,
+  "Lifts and escalators": 6,
+  "Personal data": 2,
+  "Rail regulation": 4,
+  "Security": 4,
+  "Vector control": 1,
+  "Waste": 2,
+  "Water and used water": 3,
+  "Workplace safety and health": 6
+ },
+ "by_type": {
+  "APPOINTMENT": 2,
+  "CERTIFICATE": 2,
+  "CONTINUING DUTY": 16,
+  "FRAMEWORK": 6,
+  "INSPECTION": 9,
+  "LICENCE": 5,
+  "NOTIFICATION": 4,
+  "PERMIT": 4,
+  "PLAN": 3,
+  "PROHIBITION": 2,
+  "RECORD": 1,
+  "RETURN": 4
+ },
+ "by_regulator": {
+  "BCA": 16,
+  "Cross-border railway security agency (appointed by the Minister for Transport)": 1,
+  "EMA": 2,
+  "IMDA": 1,
+  "LTA": 4,
+  "MHA": 6,
+  "MHA / SPF": 1,
+  "MOM": 6,
+  "NEA": 6,
+  "PDPC": 2,
+  "PUB": 3,
+  "SCDF": 10
+ },
+ "by_source_kind": {
+  "AGENCY": 30,
+  "POINTER": 16,
+  "SSO": 12
+ },
+ "n_instruments": 31,
+ "n_evidence": 50,
+ "evidence_by_status": {
+  "VERIFIED": 50
+ },
+ "n_watch": 7,
+ "watch_by_kind": {
+  "ANNOUNCED": 2,
+  "IN FORCE": 5
+ },
+ "watch_by_status": {
+  "VERIFIED": 7
+ },
+ "n_penalty_not_stated": 29,
+ "n_conflicts": 1,
+ "accessed_range": [
+  "2026-11-24",
+  "2026-11-24"
+ ],
+ "validation_problems": []
+}

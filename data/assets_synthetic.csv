@@ -34,6 +34,6 @@ WT-02,water_tank,Potable water storage tank 2: date of last certification,2026-1
 PV-01,pressure_vessel,Air receiver 1: date of last examination,2026-07-01,plant room
 PV-02,pressure_vessel,Air receiver 2: date of last examination,2026-07-01,plant room
 LE-01,lifting_equipment,Maintenance hoist 1: date of last examination,2026-07-15,plant room
-LE-02,lifting_equipment,Maintenance hoist 2: date of last examination,2026-08-14,plant room
+LE-02,lifting_equipment,Maintenance hoist 2: date of last examination,2026-07-30,plant room
 GEN-01,fuel_store,Diesel store for the standby generator: first day of the storage licence,2026-09-01,plant room
 SITE-01,site,The station as a whole (fixed-date returns and site-wide duties),2026-09-01,

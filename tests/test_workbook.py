@@ -52,7 +52,7 @@ def test_a_changed_rating_in_the_workbook_is_detected(built, tmp_path):
 
 def test_a_changed_status_date_in_the_workbook_is_detected(built, tmp_path):
     wb = load_workbook(built)
-    wb["Summary"]["B1"] = wb["Summary"]["B1"].value + 45
+    wb["Summary"]["B1"] = workbook.serial(workbook.inputs()["status_date"]) + 45
     path = tmp_path / "tampered.xlsx"
     wb.save(path)
     result = workbook.compare(path)

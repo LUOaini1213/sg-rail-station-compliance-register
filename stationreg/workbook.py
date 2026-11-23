@@ -276,7 +276,13 @@ def compare(path: Path = PATH, tol: float = 1e-9) -> dict:
             missing.append(f"{key[0]}!{key[1]}")
             continue
         g = got[key]
-        same = (abs(float(g) - float(w)) <= tol * max(1.0, abs(float(w)))) if isinstance(w, (int, float)) else str(g) == str(w)
+        if isinstance(w, (int, float)):
+            try:
+                same = abs(float(g) - float(w)) <= tol * max(1.0, abs(float(w)))
+            except (TypeError, ValueError):          # an empty or text cell where a number is expected
+                same = False
+        else:
+            same = str(g) == str(w)
         if not same:
             wrong.append({"cell": f"{key[0]}!{key[1]}", "workbook": str(g), "python": str(w)})
     return {"n_formula_cells_compared": len(want), "n_mismatches": len(wrong), "n_missing": len(missing),

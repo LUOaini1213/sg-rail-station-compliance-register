@@ -10,7 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import register, risk
+from . import dates, register, risk
 from . import schedule as sc
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -105,12 +105,28 @@ def run_calendar() -> dict:
         "max_out_of_service_share": cfg["max_out_of_service_share"],
         "status_counts": {s: statuses.get(s, 0) for s in sc.STATUSES},
         "open_items": view,
+        "long_cycle": [r for r in long_cycle(ci["rules"], ci["assets"], ci["end"])
+                       if not any(e.rule_id == r["rule_id"] and e.asset_id == r["asset_id"] for e in events)],
         "staggered": {"step_days": cfg["stagger_step_days"], "peak": sc.peak_stats(wl2, months),
                       "weeks_over_capacity": len(sc.weekly_clashes(ev2, cfg["weekly_capacity_hours"])),
                       "out_of_service_clashes": len(sc.out_of_service_clashes(ev2, staggered_assets, cfg["max_out_of_service_share"]))},
     }
     write_json("calendar.json", out)
     return out
+
+
+def long_cycle(rules: list[sc.Rule], assets: list[sc.Asset], end: dt.date, years: int = 25) -> list[dict]:
+    """First statutory date after the horizon for every rule and asset that has no task inside it."""
+    out = []
+    for rule in rules:
+        for asset in assets:
+            if asset.asset_type != rule.asset_type:
+                continue
+            later = sc.statutory_dates(rule, asset.anchor_date, end + dt.timedelta(days=1), dates.add_years(end, years))
+            if later:
+                out.append({"rule_id": rule.rule_id, "obligation_id": rule.obligation_id, "asset_id": asset.asset_id,
+                            "task": rule.task, "first_date_after_horizon": later[0][0].isoformat()})
+    return sorted(out, key=lambda r: (r["first_date_after_horizon"], r["rule_id"], r["asset_id"]))
 
 
 def stagger(assets: list[sc.Asset], step_days: int) -> list[sc.Asset]:

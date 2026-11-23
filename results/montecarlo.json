@@ -1,0 +1,82 @@
+{
+ "assumptions": {
+  "n_sims": 20000,
+  "base_miss_probability": 0.003,
+  "reference_alert_days": 30,
+  "load_weight": 1.0,
+  "longer_alert_factor": 2.0
+ },
+ "weekly_capacity_hours": 20,
+ "baseline": {
+  "n_sims": 20000,
+  "seed": 20261124,
+  "n_tasks": 381,
+  "expected_misses": 2.2864,
+  "mean_misses": 2.282,
+  "p_at_least_one": 0.9012,
+  "p_three_or_more": 0.3999,
+  "misses_p50": 2,
+  "misses_p95": 5,
+  "fine_ceiling_mean": 911.0,
+  "fine_ceiling_p95": 0.0,
+  "expected_misses_by_obligation": {
+   "OB-012": 1.9066,
+   "OB-023": 0.2104,
+   "OB-011": 0.0925,
+   "OB-010": 0.0456,
+   "OB-042": 0.0101,
+   "OB-029": 0.0043,
+   "OB-024": 0.004,
+   "OB-008": 0.0032
+  },
+  "n_tasks_with_fine_figure": 24
+ },
+ "longer_alerts": {
+  "n_sims": 20000,
+  "seed": 20261124,
+  "n_tasks": 381,
+  "expected_misses": 1.6167,
+  "mean_misses": 1.6163,
+  "p_at_least_one": 0.8045,
+  "p_three_or_more": 0.2208,
+  "misses_p50": 1,
+  "misses_p95": 4,
+  "fine_ceiling_mean": 632.0,
+  "fine_ceiling_p95": 0.0,
+  "expected_misses_by_obligation": {
+   "OB-012": 1.3477,
+   "OB-023": 0.1505,
+   "OB-011": 0.0668,
+   "OB-010": 0.0316,
+   "OB-042": 0.0076,
+   "OB-029": 0.0032,
+   "OB-024": 0.0029,
+   "OB-008": 0.0021
+  },
+  "n_tasks_with_fine_figure": 24
+ },
+ "staggered_anchors": {
+  "n_sims": 20000,
+  "seed": 20261124,
+  "n_tasks": 380,
+  "expected_misses": 2.0859,
+  "mean_misses": 2.0793,
+  "p_at_least_one": 0.8754,
+  "p_three_or_more": 0.3445,
+  "misses_p50": 2,
+  "misses_p95": 5,
+  "fine_ceiling_mean": 828.0,
+  "fine_ceiling_p95": 0.0,
+  "expected_misses_by_obligation": {
+   "OB-012": 1.7838,
+   "OB-023": 0.1846,
+   "OB-011": 0.0498,
+   "OB-010": 0.0414,
+   "OB-042": 0.0062,
+   "OB-029": 0.0037,
+   "OB-003": 0.0026,
+   "OB-030": 0.0024
+  },
+  "n_tasks_with_fine_figure": 24
+ }
+}
