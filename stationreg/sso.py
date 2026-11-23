@@ -58,10 +58,16 @@ def fetch_document(path: str, refresh: bool = False) -> str:
     base_url = doc_url(path) + "?WholeDoc=1"
     page = sources.fetch(base_url, refresh=refresh).read_text(encoding="utf-8", errors="replace")
     toc = _global_vars(page).get("tocSysId", "")
-    parts = [page]
-    for sid in series_ids(page):
+    parts, done, queue = [page], set(), series_ids(page)
+    while queue:                                 # a lazily loaded part may itself refer to further parts
+        sid = queue.pop(0)
+        if sid in done:
+            continue
+        done.add(sid)
         url = f"{BASE}Details/GetLazyLoadContent?TocSysId={toc}&SeriesId={sid}"
-        parts.append(sources.fetch(url, refresh=refresh).read_text(encoding="utf-8", errors="replace"))
+        part = sources.fetch(url, refresh=refresh).read_text(encoding="utf-8", errors="replace")
+        parts.append(part)
+        queue += [x for x in series_ids(part) if x not in done]
     return "\n".join(parts)
 
 
