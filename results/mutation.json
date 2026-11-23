@@ -1,0 +1,72 @@
+{
+  "n_mutants": 90,
+  "tests_collected": 86,
+  "equivalent": [],
+  "files": [
+    "stationreg/dates.py",
+    "stationreg/pipeline.py",
+    "stationreg/register.py",
+    "stationreg/risk.py",
+    "stationreg/schedule.py",
+    "stationreg/sources.py",
+    "stationreg/workbook.py"
+  ],
+  "first": {
+    "total": 83,
+    "killed": 78,
+    "survivors": [
+      {
+        "id": 22,
+        "file": "stationreg/dates.py",
+        "original": "return Date(year, d.month, min(d.day, month_end(year, d.month)))",
+        "mutation": "return Date(year, d.month, min(d.day, 28))"
+      },
+      {
+        "id": 34,
+        "file": "stationreg/schedule.py",
+        "original": "left = (event.target_date - today).days",
+        "mutation": "left = (event.statutory_date - today).days"
+      },
+      {
+        "id": 35,
+        "file": "stationreg/schedule.py",
+        "original": "return max(0, (today - event.statutory_date).days)",
+        "mutation": "return max(0, (today - event.target_date).days)"
+      },
+      {
+        "id": 60,
+        "file": "stationreg/risk.py",
+        "original": "\"p_at_least_one\": round(float((n >= 1).mean()), 4),",
+        "mutation": "\"p_at_least_one\": round(float((n > 1).mean()), 4),"
+      },
+      {
+        "id": 80,
+        "file": "stationreg/workbook.py",
+        "original": "if key not in got:\n            missing.append(f\"{key[0]}!{key[1]}\")",
+        "mutation": "if key not in got:\n            pass"
+      }
+    ]
+  },
+  "review": {
+    "added_after_first_run": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "survived_when_first_run": [
+      84,
+      85,
+      86,
+      90
+    ]
+  },
+  "final": {
+    "total": 90,
+    "killed": 90,
+    "survivors": []
+  }
+}

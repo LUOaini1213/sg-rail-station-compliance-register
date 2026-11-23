@@ -57,8 +57,9 @@ Readers short of time: the [briefing note](docs/briefing_note.md), then the [das
   {{cf_top3}} at the top (rank agreement {{tau_cf}}); these are the rare, severe risks that the register escalates
   to senior management by rule whatever their score. See [docs/risk_register.md](docs/risk_register.md).
 - **Checks.** The workbook has {{wb_cells}} formula cells, all compared with the Python engine
-  ({{wb_mismatch}} mismatches). Mutation testing: {{mut_first}} hand-written bugs caught on the first run,
-  {{mut_final}} after adding tests. {{n_tests}} tests.
+  ({{wb_mismatch}} mismatches). Mutation testing: {{mut_first}} hand-written bugs were caught on the first run;
+  {{mut_review_added}} more were then written in review and {{mut_review_survived}} of those also slipped through;
+  after new tests, {{mut_final}} are caught. {{n_tests}} tests.
 
 ## What could not be done
 

@@ -57,8 +57,9 @@ Legislation quoted here is subject to the copyright of the Singapore Government 
   R02, R04, R13 at the top (rank agreement 0.46); these are the rare, severe risks that the register escalates
   to senior management by rule whatever their score. See [docs/risk_register.md](docs/risk_register.md).
 - **Checks.** The workbook has 1,323 formula cells, all compared with the Python engine
-  (0 mismatches). Mutation testing: not yet run hand-written bugs caught on the first run,
-  not yet run after adding tests. not yet counted tests.
+  (0 mismatches). Mutation testing: 78 of 83 hand-written bugs were caught on the first run;
+  7 more were then written in review and 4 of those also slipped through;
+  after new tests, 90 of 90 are caught. 86 tests.
 
 ## What could not be done
 

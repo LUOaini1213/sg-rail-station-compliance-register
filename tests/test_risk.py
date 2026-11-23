@@ -98,3 +98,16 @@ def test_simulate_misses_limits_and_ceiling():
     assert half["fine_ceiling_mean"] == pytest.approx(20.0, abs=0.15)
     assert risk.simulate_misses(np.full(40, 0.5), np.ones(40), 2000, seed=5)["mean_misses"] == \
         risk.simulate_misses(np.full(40, 0.5), np.ones(40), 2000, seed=5)["mean_misses"]
+
+
+def test_one_certain_miss_counts_as_at_least_one():
+    # added after mutation run 1 (mutant 60)
+    out = risk.simulate_misses(np.array([1.0]), np.array([0.0]), 200, seed=1)
+    assert out["p_at_least_one"] == 1.0 and out["p_three_or_more"] == 0.0 and out["misses_p95"] == 1
+
+
+def test_ratings_move_up_as_well_as_down():
+    # added in review (mutant 90): a lower-rated risk can overtake a higher one only if ratings can rise
+    out = risk.rating_perturbation([R("A", 4, 4), R("B", 3, 3)], 4000, seed=3, p_shift=0.25, top_n=1)
+    assert 0.01 < out["share_in_top_n"]["B"] < 0.15
+    assert out["share_in_top_n"]["A"] + out["share_in_top_n"]["B"] == pytest.approx(1.0)

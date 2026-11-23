@@ -117,7 +117,18 @@ MUTANTS = [
     (PIP, "return max(figures) if figures else 0.0", "return min(figures) if figures else 0.0"),
     (PIP, "a.anchor_date - dt.timedelta(days=k * step_days)", "a.anchor_date + dt.timedelta(days=k * step_days)"),
     (PIP, "    while (y, m) <= (end.year, end.month):", "    while (y, m) < (end.year, end.month):"),
+    # added in review (2026-11-24) after the first run: independent mutants written without looking at the tests
+    (SCH, "    window = (event.target_date - event.alert_date).days", "    window = (event.statutory_date - event.alert_date).days"),
+    (SCH, "        hours[iso_week(e.target_date)] += e.effort_hours", "        hours[iso_week(e.statutory_date)] += e.effort_hours"),
+    (PIP, "end + dt.timedelta(days=1), dates.add_years(end, years))", "end, dates.add_years(end, years))"),
+    (SRC, '    if is_sso(url) and (size == 0 or code != "200"):', "    if is_sso(url) and size == 0:"),
+    (REG, '(row["status"] != "UNVERIFIED" or not row.get("note", "").strip()):', '(row["status"] != "UNVERIFIED" and not row.get("note", "").strip()):'),
+    (WBK, "=COUNTIFS(Risk!$I$2:$I${n_rk + 1},$A{k},Risk!$J$2:$J${n_rk + 1},{col}$2)", "=COUNTIFS(Risk!$J$2:$J${n_rk + 1},$A{k},Risk!$I$2:$I${n_rk + 1},{col}$2)"),
+    (RSK, "    probs = [p_shift, 1 - 2 * p_shift, p_shift]", "    probs = [2 * p_shift, 1 - 2 * p_shift, 0.0]"),
 ]
+
+# what happened to the mutants added in review when they were first run, before tests were written for them
+REVIEW = {"added_after_first_run": [84, 85, 86, 87, 88, 89, 90], "survived_when_first_run": [84, 85, 86, 90]}
 
 # (mutant id, reason) for mutants no test can kill because they do not change behaviour
 EQUIVALENT: list[tuple[int, str]] = []
@@ -177,6 +188,7 @@ def main(argv: list[str]) -> int:
     data["tests_collected"] = count_tests()
     data["equivalent"] = [{"id": i, "reason": r} for i, r in EQUIVALENT]
     data["files"] = sorted({rel for rel, _, _ in MUTANTS})
+    data["review"] = REVIEW
     data[key] = {"total": len(MUTANTS), "killed": len(MUTANTS) - len(survivors), "survivors": survivors}
     if key != "ci":
         OUT.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8", newline="\n")

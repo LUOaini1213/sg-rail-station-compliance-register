@@ -74,3 +74,11 @@ def test_a_deleted_formula_is_reported_as_missing_or_wrong(built, tmp_path):
 def test_committed_workbook_still_matches_python():
     result = workbook.compare(workbook.PATH)
     assert result["n_mismatches"] == 0 and result["n_missing"] == 0
+
+
+def test_a_cell_absent_from_the_evaluation_is_reported_as_missing(monkeypatch):
+    # added after mutation run 1 (mutant 80): the comparison must not skip a formula it cannot find
+    want = workbook.expected()
+    monkeypatch.setattr(workbook, "evaluate", lambda path=None: {k: v for k, v in want.items() if k != ("RISK", "G2")})
+    result = workbook.compare()
+    assert result["n_missing"] == 1 and result["missing"] == ["RISK!G2"] and result["n_mismatches"] == 0

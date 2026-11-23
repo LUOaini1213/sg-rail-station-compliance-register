@@ -155,3 +155,22 @@ def test_incident_deadline():
     assert sc.incident_deadline(t, 0, "days") == dt.datetime(2027, 12, 31, 23, 59, 59)
     with pytest.raises(ValueError):
         sc.incident_deadline(t, 1, "weeks")
+
+
+def test_escalation_and_overdue_days_use_the_right_dates_when_target_and_statutory_differ():
+    # added after mutation run 1 (mutants 34 and 35): statutory date Sunday 16 May, internal target Friday 14 May
+    e = sc.Event("R", "OB", "A1", "lift", "t", D(2027, 5, 16), D(2027, 5, 14), D(2027, 4, 14), 1.0, False)
+    assert sc.status(e, D(2027, 5, 3)) == "DUE SOON"          # 11 days to the target, a third of the 30-day window is 10
+    assert sc.status(e, D(2027, 5, 4)) == "ESCALATE"          # 10 days to the target (12 to the statutory date)
+    assert sc.days_overdue(e, D(2027, 5, 18)) == 2            # counted from the statutory date, not the target
+    assert sc.days_overdue(e, D(2027, 5, 15)) == 0
+
+
+def test_alert_window_and_weekly_load_follow_the_internal_target():
+    # added in review (mutants 84 and 85): statutory date Sunday 16 May, target Friday 14 May, alert 14 April
+    e = sc.Event("R", "OB", "A1", "lift", "t", D(2027, 5, 16), D(2027, 5, 14), D(2027, 4, 14), 5.0, False)
+    assert sc.status(e, D(2027, 4, 28), escalate_share=0.5) == "DUE SOON"     # 16 days left; half the 30-day window is 15
+    assert sc.status(e, D(2027, 4, 29), escalate_share=0.5) == "ESCALATE"
+    # statutory date on a Monday holiday: the work lands in the week of the Friday before
+    h = sc.Event("R", "OB", "A2", "lift", "t", D(2027, 2, 8), D(2027, 2, 5), D(2027, 1, 6), 5.0, False)
+    assert sc.weekly_clashes([h], 4.0) == [{"week": "2027-W05", "tasks": 1, "hours": 5.0}]

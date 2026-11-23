@@ -186,3 +186,8 @@ def test_monthly_on_day_properties(day, start, span):
     assert len({(d.year, d.month) for d in got}) == len(got)
     months = (end.year * 12 + end.month) - (start.year * 12 + start.month) + 1
     assert months - 2 <= len(got) <= months
+
+
+def test_anniversary_keeps_the_day_in_long_months():
+    assert dates.anniversary(D(2026, 1, 31), 2027) == D(2027, 1, 31)        # added after mutation run 1 (mutant 22)
+    assert dates.anniversary(D(2026, 8, 30), 2031) == D(2031, 8, 30)

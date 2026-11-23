@@ -141,3 +141,11 @@ def test_montecarlo_scenarios_are_ordered_and_reproducible(ci):
     top = next(iter(base["expected_misses_by_obligation"]))
     row = {r["id"]: r for r in register.read(register.OBLIGATIONS)}[top]
     assert row["domain"] == "Lifts and escalators"            # monthly checks on 24 units dominate the count
+
+
+def test_long_cycle_starts_the_day_after_the_horizon():
+    # added in review (mutant 86): a task due on the last day of the horizon belongs to the horizon
+    rule = sc.Rule("X", "OB-001", "site", "year-end return", "FIXED_ANNUAL", month=12, day=31)
+    assets = [sc.Asset("S", "site", "", D(2026, 1, 1)), sc.Asset("L", "lift", "", D(2026, 1, 1))]
+    out = pipeline.long_cycle([rule], assets, D(2027, 12, 31))
+    assert [(r["asset_id"], r["first_date_after_horizon"]) for r in out] == [("S", "2028-12-31")]
