@@ -61,7 +61,8 @@ def test_fetch_spaces_requests_to_the_same_host(tmp_path, monkeypatch):
     sources.fetch("https://www.mom.gov.sg/a", cache=tmp_path)
     sources.fetch("https://www.mom.gov.sg/b", cache=tmp_path)
     assert len(calls) == 4 and len(slept) == 2
-    assert sources.SSO_DELAY_S - 1 < slept[0] <= sources.SSO_DELAY_S and 1.0 < slept[1] <= 2.0
+    assert sources.SSO_DELAY_S - 1 < slept[0] <= sources.SSO_DELAY_S + 0.05      # file times are coarse on some systems
+    assert sources.OTHER_DELAY_S - 1 < slept[1] <= sources.OTHER_DELAY_S + 0.05
     assert sources.SSO_DELAY_S >= 6.0          # never faster than the crawl delay the site's robots.txt asks for
     assert sources.is_sso("https://sso.agc.gov.sg/x") and not sources.is_sso("https://www.mom.gov.sg/")
 

@@ -1,8 +1,8 @@
 {
  "checked_on": "2026-11-24",
- "n_rows": 115,
- "n_marked_verified": 99,
- "n_verified_and_found": 99,
+ "n_rows": 128,
+ "n_marked_verified": 112,
+ "n_verified_and_found": 112,
  "verified_but_not_confirmed": [],
  "source_not_available": [],
  "n_unverified_rows": 16,
@@ -700,6 +700,84 @@
   {
    "table": "watch",
    "id": "RW-07",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-01",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-02",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-03",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-04",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-05",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-06",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-07",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-08",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-09",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-10",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-11",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-12",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "checklist",
+   "id": "CL-13",
    "status": "VERIFIED",
    "quote_found": true
   }

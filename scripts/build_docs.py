@@ -116,7 +116,7 @@ def risk_doc(risks, results, scales, intro: str) -> str:
                      r["owner_role"], s["escalation"],
                      f"{r['kri']} (amber: {r['kri_amber']}; red: {r['kri_red']})", r["linked_obligations"]])
     out.append(table(["ID", "Risk", "Cause", "Consequence", "Inherent (L x C)", "Controls", "Residual (L x C)", "Owner (role)",
-                      "Escalation", "Key risk indicator", "Register rows"], rows))
+                      "Escalation", "Key risk indicator", "Register domains"], rows))
     return "\n".join(out).rstrip() + "\n"
 
 

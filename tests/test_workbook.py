@@ -56,8 +56,9 @@ def test_a_changed_status_date_in_the_workbook_is_detected(built, tmp_path):
     path = tmp_path / "tampered.xlsx"
     wb.save(path)
     result = workbook.compare(path)
-    assert result["n_mismatches"] > 10
-    assert any(m["cell"].startswith("CALENDAR!K") for m in result["mismatches"])
+    n_tasks = len(workbook.inputs()["events"])
+    assert result["n_mismatches"] > n_tasks               # every days-to-due cell, plus the statuses that flip
+    assert all(m["cell"].startswith("CALENDAR!") for m in result["mismatches"])
 
 
 def test_a_deleted_formula_is_reported_as_missing_or_wrong(built, tmp_path):
