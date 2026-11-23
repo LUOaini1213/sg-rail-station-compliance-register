@@ -127,3 +127,12 @@ def test_fixture_helper_does_not_leak_between_tests():
     b = copy.deepcopy(a)
     a["quote"] = ""
     assert b["quote"]
+
+
+def test_pointer_rows_must_be_unverified_and_explained():
+    pointer = dict(source_kind="POINTER", sso_path="", sso_provision="", source_url="https://www.example.gov.sg/page", quote="",
+                   frequency="Not verified", lead_time="Not verified", penalty="Not verified")
+    assert register.validate([ob(status="UNVERIFIED", note="Source read but not quoted", **pointer)], [], []) == []
+    expect("a pointer row must be UNVERIFIED", [ob(status="UNVERIFIED", note="", **pointer)])
+    expect("a pointer row must be UNVERIFIED", [ob(status="VERIFIED", note="x", **{**pointer, "quote": ""})])
+    expect("quotation longer than 0", [ob(status="UNVERIFIED", note="x", **{**pointer, "quote": "some text"})])

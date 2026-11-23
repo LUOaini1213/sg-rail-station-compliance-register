@@ -1,0 +1,707 @@
+{
+ "checked_on": "2026-11-24",
+ "n_rows": 115,
+ "n_marked_verified": 99,
+ "n_verified_and_found": 99,
+ "verified_but_not_confirmed": [],
+ "source_not_available": [],
+ "n_unverified_rows": 16,
+ "n_pointer_rows": 16,
+ "n_sources": 31,
+ "n_sso_documents": 4,
+ "n_agency_pages": 27,
+ "n_holidays": 26,
+ "holidays_not_found": [],
+ "rows": [
+  {
+   "table": "obligations",
+   "id": "OB-001",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-002",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-003",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-004",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-005",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-006",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-007",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-008",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-009",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-010",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-011",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-012",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-013",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-014",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-015",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-016",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-017",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-018",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-019",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-020",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-021",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-022",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-023",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-024",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-025",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-026",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-027",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-028",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-029",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-030",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-031",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-032",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-033",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-034",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-035",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-036",
+   "status": "UNVERIFIED",
+   "quote_found": null
+  },
+  {
+   "table": "obligations",
+   "id": "OB-037",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-038",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-039",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-040",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-041",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-042",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-043",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-044",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-045",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-046",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-047",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-048",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-049",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-050",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-051",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-052",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-053",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-054",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-055",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-056",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-057",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "obligations",
+   "id": "OB-058",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-001",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-002",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-003",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-004",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-005",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-006",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-007",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-008",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-009",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-010",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-011",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-012",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-013",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-014",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-015",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-016",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-017",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-018",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-019",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-020",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-021",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-022",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-023",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-024",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-025",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-026",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-027",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-028",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-029",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-030",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-031",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-032",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-033",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-034",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-035",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-036",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-037",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-038",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-039",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-040",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-041",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-042",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-043",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-044",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-045",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-046",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-047",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-048",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-049",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-050",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "watch",
+   "id": "RW-01",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "watch",
+   "id": "RW-02",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "watch",
+   "id": "RW-03",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "watch",
+   "id": "RW-04",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "watch",
+   "id": "RW-05",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "watch",
+   "id": "RW-06",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "watch",
+   "id": "RW-07",
+   "status": "VERIFIED",
+   "quote_found": true
+  }
+ ]
+}

@@ -127,9 +127,9 @@ def fetch(url: str, cache: Path = CACHE, refresh: bool = False) -> Path:
     _stamp(url, cache).write_text("", encoding="utf-8")
     (cache / ".log").open("a", encoding="utf-8").write(
         "\t".join((dt.datetime.now(SGT).isoformat(timespec="seconds"), url, str(size), code)) + "\n")
-    if is_sso(url) and (size == 0 or code == "202"):
+    if is_sso(url) and (size == 0 or code != "200"):
         raw.unlink(missing_ok=True)
-        raise Challenged(f"{url}: HTTP {code or '?'} with {size} bytes; the site is challenging automated requests")
+        raise Challenged(f"{url}: HTTP {code or '?'} with {size} bytes; the site is challenging or blocking automated requests")
     return raw
 
 

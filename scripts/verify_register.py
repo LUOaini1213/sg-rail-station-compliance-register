@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "results" / "source_check.json"
 MANIFEST = ROOT / "data" / "sources_manifest.csv"
 HOLIDAYS = ROOT / "data" / "public_holidays.csv"
+CHECKLIST = ROOT / "data" / "checklist_fire_certificate.csv"
 
 
 def provision_text(path: str, prov: str, offline: bool) -> tuple[str | None, dict | None]:
@@ -35,7 +36,7 @@ def provision_text(path: str, prov: str, offline: bool) -> tuple[str | None, dic
     if doc is None and not offline:
         try:
             doc = sso.store_document(path)
-        except sources.OutsideWindow:
+        except (sources.OutsideWindow, sources.Challenged):
             doc = None
     if doc is None:
         return None, None
@@ -48,7 +49,7 @@ def page_text(url: str, offline: bool) -> str | None:
     if not raw.exists() and not offline:
         try:
             sources.fetch(url)
-        except (sources.NotPermitted, sources.OutsideWindow):
+        except (sources.NotPermitted, sources.OutsideWindow, sources.Challenged):
             return None
     return sources.text_of(url) if raw.exists() else None
 
@@ -58,8 +59,13 @@ def main() -> int:
     obligations, evidence, watch = register.load()
     holidays = register.read(HOLIDAYS) if HOLIDAYS.exists() else []
     rows = [("obligations", r) for r in obligations] + [("evidence", r) for r in evidence] + [("watch", r) for r in watch]
+    if CHECKLIST.exists():
+        rows += [("checklist", r) for r in register.read(CHECKLIST)]
     report, manifest = [], {}
     for table, r in rows:
+        if r["source_kind"] == "POINTER":            # read but not quoted, or not opened: nothing to confirm
+            report.append({"table": table, "id": r["id"], "status": r["status"], "quote_found": None})
+            continue
         if r["source_kind"] == "SSO":
             text, doc = provision_text(r["sso_path"], r["sso_provision"], offline)
             if doc is not None:
@@ -87,7 +93,8 @@ def main() -> int:
             manifest[h["source_url"]] = {"url": h["source_url"], "kind": "AGENCY", "title": "", "version": "",
                                          "bytes": raw.stat().st_size, "sha256": sources.sha256(raw)}
     bad = [x["id"] for x in report if x["status"] == "VERIFIED" and x["quote_found"] is not True]
-    unchecked = [x["id"] for x in report if x["quote_found"] is None]
+    pointers = {(t, r["id"]) for t, r in rows if r["source_kind"] == "POINTER"}
+    unchecked = [x["id"] for x in report if x["quote_found"] is None and (x["table"], x["id"]) not in pointers]
     summary = {
         "checked_on": dt.datetime.now(sources.SGT).date().isoformat(),
         "n_rows": len(report),
@@ -96,6 +103,7 @@ def main() -> int:
         "verified_but_not_confirmed": bad,
         "source_not_available": unchecked,
         "n_unverified_rows": sum(x["status"] == "UNVERIFIED" for x in report),
+        "n_pointer_rows": len(pointers),
         "n_sources": len(manifest),
         "n_sso_documents": sum(m["kind"] == "SSO" for m in manifest.values()),
         "n_agency_pages": sum(m["kind"] == "AGENCY" for m in manifest.values()),

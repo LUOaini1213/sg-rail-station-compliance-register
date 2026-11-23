@@ -22,10 +22,10 @@ OBLIGATION_TYPES = ("LICENCE", "PERMIT", "CERTIFICATE", "INSPECTION", "RETURN", 
                     "APPOINTMENT", "PLAN", "CONTINUING DUTY", "PROHIBITION", "FRAMEWORK")
 APPLICABILITY = ("APPLIES", "LIKELY", "DEPENDS ON FACTS")
 STATUS = ("VERIFIED", "UNVERIFIED")
-SOURCE_KINDS = ("SSO", "AGENCY")
+SOURCE_KINDS = ("SSO", "AGENCY", "POINTER")      # POINTER: a source read but not quoted, or not opened
 SUPPORTS = ("obligation", "duty_holder", "frequency", "lead_time", "penalty", "applicability", "definition")
 WATCH_KINDS = ("IN FORCE", "NOT YET IN FORCE", "GUIDANCE CHANGE", "ANNOUNCED")
-MAX_QUOTE = {"SSO": 600, "AGENCY": 300}
+MAX_QUOTE = {"SSO": 600, "AGENCY": 300, "POINTER": 0}
 NOT_STATED = "Not stated in the text quoted"
 WORD_NUMBERS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7",
                 "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12", "once": "1", "twice": "2",
@@ -93,6 +93,8 @@ def source_problems(row: dict, label: str) -> list[str]:
             out.append(f"{label}: source_url does not match the SSO path and provision")
     elif row["sso_path"] or row["sso_provision"]:
         out.append(f"{label}: agency row with SSO path or provision")
+    if row["source_kind"] == "POINTER" and (row["status"] != "UNVERIFIED" or not row.get("note", "").strip()):
+        out.append(f"{label}: a pointer row must be UNVERIFIED and must say why in its note")
     return out
 
 
