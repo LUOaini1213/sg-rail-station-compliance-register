@@ -24,18 +24,16 @@ status note drawn from the register would say. Figures about tasks and risks des
 381 dated tasks in 2027 for 38 SYNTHETIC assets: 159 done, **3 overdue**,
 **14 to escalate** (inside the last 25% of their alert window), 40 due soon.
 
-| Task | Asset | Statutory date | Days left | Status | Register row |
+| Task | Assets | Statutory date | Days left | Status | Register row |
 |---|---|---|---|---|---|
 | Submit the yearly Water Efficiency Management Plan | SITE-01 | 30 Jun 2027 | 0 | ESCALATE | OB-030 |
-| Yearly examination, inspection and testing of the lift with the engineer present | L01 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
-| Yearly examination, inspection and testing of the lift with the engineer present | L02 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
-| Yearly examination, inspection and testing of the lift with the engineer present | L03 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
-| Yearly examination, inspection and testing of the lift with the engineer present | L04 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
-| Yearly examination, inspection and testing of the escalator with the engineer present | E01 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
-| Yearly examination, inspection and testing of the escalator with the engineer present | E02 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
-| Yearly examination, inspection and testing of the escalator with the engineer present | E03 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
-| Yearly examination, inspection and testing of the escalator with the engineer present | E04 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
-| Yearly examination, inspection and testing of the escalator with the engineer present | E05 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
+| Yearly examination, inspection and testing of the lift with the engineer present | 4 units: L01, L02, L03, L04 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
+| Yearly examination, inspection and testing of the escalator with the engineer present | 8 units: E01, E02, E03, E04, E05, E06, E07, E08 | 15 Jul 2027 | 15 | ESCALATE | OB-011 |
+| Renew the electrical installation licence | EI-01 | 17 Jul 2027 | 17 | ESCALATE | OB-024 |
+| Examination of the maintenance hoist by an Authorised Examiner | LE-01 | 15 Jul 2027 | 15 | DUE SOON | OB-042 |
+| Yearly examination, inspection and testing of the lift with the engineer present | 4 units: L05, L06, L07, L08 | 22 Jul 2027 | 22 | DUE SOON | OB-011 |
+| Yearly examination, inspection and testing of the escalator with the engineer present | 8 units: E09, E10, E11, E12, E13, E14, E15, E16 | 29 Jul 2027 | 29 | DUE SOON | OB-011 |
+| Examination of the maintenance hoist by an Authorised Examiner | LE-02 | 30 Jul 2027 | 30 | DUE SOON | OB-042 |
 
 Workload is uneven: Jul 2027 needs 88 hours against an average of 19, because lifts and
 escalators commissioned in the same fortnight share permit anniversaries. On the worst day 6 of 6 escalators in the 'concourse to platform (south)' group (29 Jul 2027) would be

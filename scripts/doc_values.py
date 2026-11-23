@@ -73,8 +73,16 @@ def build() -> tuple[dict, dict]:
     peak, stag = cal["peak"], cal["staggered"]
     lifts = [c for c in cal["out_of_service_clashes"] if c["asset_type"] == "lift"]
     worst = max(cal["out_of_service_clashes"], key=lambda c: (c["out_of_service"] / c["of"], c["out_of_service"]))
-    upcoming = [r for r in cal["open_items"] if r["status"] != "OVERDUE"][:10]
-    open_rows = [[r["status"], r["task"], r["asset_id"], bd.nice_date(r["statutory_date"]), r["obligation_id"]] for r in cal["open_items"][:12]]
+    def grouped(items: list[dict]) -> list[dict]:
+        """One line per task, date and status, with the assets it covers."""
+        out: dict = {}
+        for r in items:
+            out.setdefault((r["status"], r["task"], r["statutory_date"], r["obligation_id"], r["days_to_statutory"]), []).append(r["asset_id"])
+        return [{"status": k[0], "task": k[1], "statutory_date": k[2], "obligation_id": k[3], "days": k[4],
+                 "assets": (ids[0] if len(ids) == 1 else f"{len(ids)} units: {', '.join(ids)}")} for k, ids in out.items()]
+    groups = grouped(cal["open_items"])
+    upcoming = [g for g in groups if g["status"] != "OVERDUE"][:8]
+    open_rows = [[g["status"], g["task"], g["assets"], bd.nice_date(g["statutory_date"]), g["obligation_id"]] for g in groups[:10]]
     sens = rk["method_sensitivity"]["methods"]
     pert = rk["rating_perturbation"]
     top = rk["ranking_residual"][:rk["top_n"]]
@@ -111,9 +119,9 @@ def build() -> tuple[dict, dict]:
         "stag_weeks_over": stag["weeks_over_capacity"], "stag_clashes": stag["out_of_service_clashes"],
         "n_done": cal["status_counts"]["DONE"], "n_overdue": cal["status_counts"]["OVERDUE"], "n_escalate": cal["status_counts"]["ESCALATE"],
         "n_due_soon": cal["status_counts"]["DUE SOON"], "n_upcoming": cal["status_counts"]["UPCOMING"],
-        "open_table": bd.table(["Status", "Task", "Asset", "Statutory date", "Register row"], open_rows),
-        "upcoming_table": bd.table(["Task", "Asset", "Statutory date", "Days left", "Status", "Register row"],
-                                   [[r["task"], r["asset_id"], bd.nice_date(r["statutory_date"]), r["days_to_statutory"], r["status"], r["obligation_id"]] for r in upcoming]),
+        "open_table": bd.table(["Status", "Task", "Assets", "Statutory date", "Register row"], open_rows),
+        "upcoming_table": bd.table(["Task", "Assets", "Statutory date", "Days left", "Status", "Register row"],
+                                   [[g["task"], g["assets"], bd.nice_date(g["statutory_date"]), g["days"], g["status"], g["obligation_id"]] for g in upcoming]),
         "workload_table": bd.table(["Month", "Tasks", "Hours"], [[month_name(k), x["tasks"], f"{x['hours']:.1f}"] for k, x in cal["monthly_workload"].items()]),
         "long_cycle_table": bd.table(["Task", "Asset", "First date after the horizon", "Register row"],
                                      [[r["task"], r["asset_id"], bd.nice_date(r["first_date_after_horizon"]), r["obligation_id"]] for r in cal["long_cycle"]]),
