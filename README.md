@@ -31,7 +31,7 @@ Legislation quoted here is subject to the copyright of the Singapore Government 
   was found in the cited source on 2026-11-24 (12 against a provision of an Act or regulation,
   30 against a page or circular of the responsible agency). **16 are UNVERIFIED**
   pointers with no quotation, because the source could not be opened or may not be quoted; each says why.
-  With supporting evidence, watch-log and checklist rows, 115 of 115 quotations were confirmed
+  With supporting evidence, watch-log and checklist rows, 116 of 116 quotations were confirmed
   in 31 sources. See [docs/register.md](docs/register.md).
 - **Applicability is mostly conditional.** Only 12 rows are marked APPLIES; 16 are LIKELY and
   30 DEPEND ON FACTS such as a Gazette designation, an asset the station may not have, or which

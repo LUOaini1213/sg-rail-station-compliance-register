@@ -56,7 +56,7 @@ identifies itself as a script (`stationreg/sources.py`; the behaviour is tested 
 
 ## Sources checked
 
-115 of 115 quotations were found in their sources on 2026-11-24: a statute quotation
+116 of 116 quotations were found in their sources on 2026-11-24: a statute quotation
 must appear in the exact provision it is attributed to, an agency quotation in the text of the page. Pages are
 not committed; this table records what was checked.
 

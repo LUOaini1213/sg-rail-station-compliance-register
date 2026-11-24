@@ -1,8 +1,8 @@
 {
  "checked_on": "2026-11-24",
- "n_rows": 131,
- "n_marked_verified": 115,
- "n_verified_and_found": 115,
+ "n_rows": 132,
+ "n_marked_verified": 116,
+ "n_verified_and_found": 116,
  "verified_but_not_confirmed": [],
  "source_not_available": [],
  "n_unverified_rows": 16,
@@ -676,6 +676,12 @@
   {
    "table": "evidence",
    "id": "EV-053",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-054",
    "status": "VERIFIED",
    "quote_found": true
   },
