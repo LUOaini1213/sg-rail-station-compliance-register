@@ -25,7 +25,7 @@ STATUS = ("VERIFIED", "UNVERIFIED")
 SOURCE_KINDS = ("SSO", "AGENCY", "POINTER")      # POINTER: a source read but not quoted, or not opened
 SUPPORTS = ("obligation", "duty_holder", "frequency", "lead_time", "penalty", "applicability", "definition")
 WATCH_KINDS = ("IN FORCE", "NOT YET IN FORCE", "GUIDANCE CHANGE", "ANNOUNCED")
-MAX_QUOTE = {"SSO": 600, "AGENCY": 300, "POINTER": 0}
+MAX_QUOTE = {"SSO": 300, "AGENCY": 300, "POINTER": 0}
 NOT_STATED = "Not stated in the text quoted"
 WORD_NUMBERS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7",
                 "eight": "8", "nine": "9", "ten": "10", "eleven": "11", "twelve": "12", "once": "1", "twice": "2",

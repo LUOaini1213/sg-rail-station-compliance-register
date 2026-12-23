@@ -24,7 +24,7 @@ def config() -> dict:
 
 def write_json(name: str, obj) -> None:
     RESULTS.mkdir(exist_ok=True)
-    (RESULTS / name).write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    (RESULTS / name).write_text(json.dumps(obj, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
 
 def load_done(path: Path) -> set[str]:
@@ -74,7 +74,7 @@ def run_calendar() -> dict:
     by_type = Counter(e.asset_type for e in events)
     moved = [e for e in events if e.target_date != e.statutory_date]
     statuses = Counter(sc.status(e, status_date, e.key in done, cfg["escalate_share"]) for e in events)
-    view = sc.overdue_view(events, status_date, done)
+    view = sc.overdue_view(events, status_date, done, cfg["escalate_share"])
     weekly = sc.weekly_clashes(events, cfg["weekly_capacity_hours"])
     oos = sc.out_of_service_clashes(events, ci["assets"], cfg["max_out_of_service_share"])
     # the same calendar with renewal and inspection anchors spread out (what staggering would buy)

@@ -1,8 +1,11 @@
 {
  "checked_on": "2026-11-24",
- "n_rows": 132,
- "n_marked_verified": 116,
- "n_verified_and_found": 116,
+ "agency_checked_on": "2026-12-23",
+ "n_agency_quotes": 84,
+ "n_sso_quotes": 34,
+ "n_rows": 134,
+ "n_marked_verified": 118,
+ "n_verified_and_found": 118,
  "verified_but_not_confirmed": [],
  "source_not_available": [],
  "n_unverified_rows": 16,
@@ -682,6 +685,18 @@
   {
    "table": "evidence",
    "id": "EV-054",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-055",
+   "status": "VERIFIED",
+   "quote_found": true
+  },
+  {
+   "table": "evidence",
+   "id": "EV-056",
    "status": "VERIFIED",
    "quote_found": true
   },

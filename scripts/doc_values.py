@@ -68,7 +68,7 @@ def build() -> tuple[dict, dict]:
         rows = [r for r in obligations if r["domain"] == d]
         dom_rows.append([d, len(rows), sum(r["status"] == "VERIFIED" for r in rows), sum(r["status"] == "UNVERIFIED" for r in rows),
                          ", ".join(sorted({r["regulator"] for r in rows}))])
-    unverified = [[r["id"], r["domain"], r["instrument"], r["note"].split(". ")[0] + "."] for r in obligations if r["status"] == "UNVERIFIED"]
+    unverified = [[r["id"], r["domain"], r["instrument"], r["note"]] for r in obligations if r["status"] == "UNVERIFIED"]
     conflicts = [f"{x['id']}: {x['note']}" for x in list(obligations) + list(watch) + checklist if "CONFLICT" in x.get("note", "")]
     peak, stag = cal["peak"], cal["staggered"]
     lifts = [c for c in cal["out_of_service_clashes"] if c["asset_type"] == "lift"]
@@ -86,6 +86,12 @@ def build() -> tuple[dict, dict]:
     sens = rk["method_sensitivity"]["methods"]
     pert = rk["rating_perturbation"]
     top = rk["ranking_residual"][:rk["top_n"]]
+    cut = rrow[top[-1]]["residual"]                      # rating of the last risk above the cut, and who shares it
+    tied = [i for i in rk["ranking_residual"] if rrow[i]["residual"] == cut]
+    tied_in, tied_out = [i for i in tied if i in top], [i for i in tied if i not in top]
+    tie_note = "" if not tied_out else (
+        f"{', '.join(tied_out)} carry the same residual rating ({cut[0]} x {cut[1]}) as {' and '.join(tied_in)} and fall below the "
+        f"cut only because the last tie-break is the ID, so the last {len(tied_in)} of these {len(top)} places are shared by {len(tied)} risks.")
     watch_sorted = sorted(watch, key=lambda w: w["effective_date"] or "9999", reverse=True)
     first, final = mut.get("first"), mut.get("final")
     bcal = [h for h in history if h["sso_path"] == "Act/BCA1989"]
@@ -96,7 +102,8 @@ def build() -> tuple[dict, dict]:
         "n_evidence": reg["n_evidence"], "n_watch": reg["n_watch"], "n_domains": len(domains), "n_instruments": reg["n_instruments"],
         "n_applies": appl.get("APPLIES", 0), "n_likely": appl.get("LIKELY", 0), "n_depends": appl.get("DEPENDS ON FACTS", 0),
         "n_conflicts": len(conflicts), "conflict_list": "\n".join(f"- {c}" for c in conflicts),
-        "accessed": reg["accessed_range"][1], "checked_on": src["checked_on"],
+        "accessed": reg["accessed_range"][1], "checked_on": src["checked_on"], "agency_checked_on": src["agency_checked_on"],
+        "n_agency_quotes": src["n_agency_quotes"], "n_sso_quotes": src["n_sso_quotes"],
         "n_quotes": src["n_marked_verified"], "n_quotes_found": src["n_verified_and_found"], "n_sources": src["n_sources"],
         "n_sso_docs": src["n_sso_documents"], "n_agency_pages": src["n_agency_pages"], "n_checklist": len(checklist),
         "n_penalty_not_stated": reg["n_penalty_not_stated"],
@@ -109,13 +116,14 @@ def build() -> tuple[dict, dict]:
         "n_assets": cal["n_assets"], "n_rules": cal["n_rules"], "n_events": cal["n_events"], "n_moved": cal["n_targets_moved_for_weekend_or_holiday"],
         "n_rules_real": sum(r["basis"].startswith("REAL") for r in rules), "n_rules_unverified": sum(r["basis"].startswith("UNVERIFIED") for r in rules),
         "n_rules_assumption": sum(r["basis"].startswith("ASSUMPTION") for r in rules),
-        "peak_month": month_name(peak["peak_month"]), "peak_hours": f"{peak['peak_hours']:.0f}", "mean_hours": f"{peak['mean_hours']:.0f}",
+        "peak_month": month_name(peak["peak_month"]), "peak_hours": f"{peak['peak_hours']:.1f}", "mean_hours": f"{peak['mean_hours']:.1f}",
         "peak_ratio": f"{peak['peak_to_mean']:.1f}", "capacity": cal["weekly_capacity_hours"], "n_weeks_over": len(cal["weeks_over_capacity"]),
         "weeks_over": ", ".join(f"{w['week']} ({w['hours']:.0f} hours)" for w in cal["weeks_over_capacity"]),
         "n_clashes": len(cal["out_of_service_clashes"]), "n_lift_clashes": len(lifts),
         "worst_clash": f"{worst['out_of_service']} of {worst['of']} {worst['asset_type']}s in the '{worst['zone']}' group ({bd.nice_date(worst['date'])})",
+        "stagger_max": stag["step_days"] * (sum(a["asset_type"] == "escalator" for a in bd.read_csv(DATA / "assets_synthetic.csv")) - 1),
         "max_share": f"{cal['max_out_of_service_share']:.0%}", "stagger_days": stag["step_days"],
-        "stag_peak_ratio": f"{stag['peak']['peak_to_mean']:.1f}", "stag_peak_hours": f"{stag['peak']['peak_hours']:.0f}",
+        "stag_peak_ratio": f"{stag['peak']['peak_to_mean']:.1f}", "stag_peak_hours": f"{stag['peak']['peak_hours']:.1f}",
         "stag_weeks_over": stag["weeks_over_capacity"], "stag_clashes": stag["out_of_service_clashes"],
         "n_done": cal["status_counts"]["DONE"], "n_overdue": cal["status_counts"]["OVERDUE"], "n_escalate": cal["status_counts"]["ESCALATE"],
         "n_due_soon": cal["status_counts"]["DUE SOON"], "n_upcoming": cal["status_counts"]["UPCOMING"],
@@ -136,9 +144,9 @@ def build() -> tuple[dict, dict]:
         "senior_list": ", ".join(f"{i} ({rrow[i]['title'].lower()})" for i in rk["escalated_to_senior_management"]),
         "n_senior": len(rk["escalated_to_senior_management"]),
         "stable_top": " and ".join(i for i in top if all(i in m["order"][:rk["top_n"]] for m in sens.values())),
-        "sens_table": bd.table(["Scoring rule", "Rank agreement with L x C (Kendall tau)", "Enter the top " + str(rk["top_n"]), "Leave the top " + str(rk["top_n"]), "Top " + str(rk["top_n"])],
-                               [[m.replace("_", " "), f"{s['kendall_tau']:.2f}", ", ".join(s["top_n_entered"]) or "none", ", ".join(s["top_n_left"]) or "none", ", ".join(s["order"][:rk["top_n"]])] for m, s in sens.items()]),
-        "tau_cf": f"{sens['consequence_first']['kendall_tau']:.2f}", "cf_top3": ", ".join(sens["consequence_first"]["order"][:3]),
+        "sens_table": bd.table(["Scoring rule", "Rank agreement with L x C (Kendall tau of the listed orders)", "The same with tied scores left tied (tau-b)", "Enter the top " + str(rk["top_n"]), "Leave the top " + str(rk["top_n"]), "Top " + str(rk["top_n"])],
+                               [[m.replace("_", " "), f"{s['kendall_tau']:.2f}", f"{s['tau_b_scores']:.2f}", ", ".join(s["top_n_entered"]) or "none", ", ".join(s["top_n_left"]) or "none", ", ".join(s["order"][:rk["top_n"]])] for m, s in sens.items()]),
+        "tie_note": tie_note, "taub_cf": f"{sens['consequence_first']['tau_b_scores']:.2f}", "tau_cf": f"{sens['consequence_first']['kendall_tau']:.2f}", "cf_top3": ", ".join(sens["consequence_first"]["order"][:3]),
         "pert_sims": f"{pert['n_sims']:,}", "pert_shift": f"{pert['p_shift']:.0%}",
         "pert_table": bd.table(["Risk", "Share of runs in the top " + str(rk["top_n"]), "Rank range (5th to 95th percentile)"],
                                [[i, f"{pert['share_in_top_n'][i]:.0%}", f"{pert['rank_p05'][i]} to {pert['rank_p95'][i]}"]
@@ -175,8 +183,8 @@ def build() -> tuple[dict, dict]:
     for r in risks:
         r["linked_obligations"] = r["linked_domains"]
     intro = (f"# Obligations register\n\n{NOTE}\n\n{SSO_NOTICE}\n\n"
-             f"{v['n_ob']} rows in {v['n_domains']} domains; {v['n_verified']} VERIFIED (the quotation was found in the cited source on "
-             f"{v['checked_on']}) and {v['n_unverified']} UNVERIFIED (pointers with no quotation; the note says why). "
+             f"{v['n_ob']} rows in {v['n_domains']} domains; {v['n_verified']} VERIFIED (the quotation was found in the cited source: statutes on "
+             f"{v['checked_on']}, agency pages on {v['agency_checked_on']}) and {v['n_unverified']} UNVERIFIED (pointers with no quotation; the note says why). "
              "\"Applies?\" is the author's reading for a generic rail station of this kind: APPLIES, LIKELY, or DEPENDS ON FACTS with the fact named. "
              "Abbreviations: BCA, Building and Construction Authority; SCDF, Singapore Civil Defence Force; MOM, Ministry of Manpower; "
              "MHA, Ministry of Home Affairs; LTA, Land Transport Authority; NEA, National Environment Agency; PUB, the national water agency; "
@@ -184,7 +192,7 @@ def build() -> tuple[dict, dict]:
              "SPF, Singapore Police Force; s, section; reg, regulation.\n\n"
              "<!-- Generated by scripts/build_docs.py from data/obligations.csv and data/evidence.csv. Do not edit by hand. -->")
     w_intro = (f"# Regulatory watch log\n\n{NOTE}\n\n{SSO_NOTICE}\n\nChanges to the law or to published guidance found for the two years to "
-               f"{v['accessed']}, newest first where dated. IN FORCE means the source shows the change has taken effect.\n\n"
+               f"{v['checked_on']}, newest first where dated. IN FORCE means the source shows the change has taken effect.\n\n"
                "<!-- Generated by scripts/build_docs.py from data/regulatory_watch.csv and data/sso_version_history.csv. Do not edit by hand. -->")
     h_intro = ("Version dates since 24 November 2024 shown on the timeline of each Singapore Statutes Online page that was opened. "
                "Only five instruments could be opened, so this table is not a complete amendment history of the register.")

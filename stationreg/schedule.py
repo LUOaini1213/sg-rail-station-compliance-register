@@ -220,12 +220,12 @@ def out_of_service_clashes(events: list[Event], assets: list[Asset], max_share: 
     return out
 
 
-def overdue_view(events: list[Event], today: Date, done_keys: set[str]) -> list[dict]:
+def overdue_view(events: list[Event], today: Date, done_keys: set[str], escalate_share: float = 1 / 3) -> list[dict]:
     """Every task that is not UPCOMING and not DONE on `today`, worst first."""
     order = {s: i for i, s in enumerate(("OVERDUE", "ESCALATE", "DUE SOON"))}
     rows = []
     for e in events:
-        s = status(e, today, e.key in done_keys)
+        s = status(e, today, e.key in done_keys, escalate_share)
         if s in order:
             rows.append({**event_row(e), "status": s, "days_overdue": days_overdue(e, today),
                          "days_to_statutory": (e.statutory_date - today).days})

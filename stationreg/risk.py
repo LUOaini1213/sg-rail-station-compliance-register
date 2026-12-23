@@ -98,9 +98,25 @@ def kendall_tau(order_a: list[str], order_b: list[str]) -> float:
     return (concordant - discordant) / (n * (n - 1) / 2)
 
 
+def tau_b(x: list[float], y: list[float]) -> float:
+    """Kendall tau-b between two lists of scores: a pair tied in either list is not counted as agreement.
+
+    `kendall_tau` compares two listed orders, in which every tie has already been broken (in the end by id),
+    so tied risks count as agreeing there; this version leaves them tied.
+    """
+    balance = pairs_x = pairs_y = 0
+    for i, j in itertools.combinations(range(len(x)), 2):
+        a, b = int(np.sign(x[i] - x[j])), int(np.sign(y[i] - y[j]))
+        balance += a * b
+        pairs_x += a != 0
+        pairs_y += b != 0
+    return balance / (pairs_x * pairs_y) ** 0.5 if pairs_x and pairs_y else 0.0
+
+
 def method_sensitivity(risks: list[dict], top_n: int = 5, which: str = "residual") -> dict:
     """How the ranking changes when the scoring rule changes, against the product rule."""
     base = ranking(risks, "product", which)
+    scores = {m: [score(r[f"{which}_l"], r[f"{which}_c"], m) for r in risks] for m in METHODS}
     out = {"baseline": base, "top_n": top_n, "methods": {}}
     for m in METHODS[1:]:
         order = ranking(risks, m, which)
@@ -108,6 +124,7 @@ def method_sensitivity(risks: list[dict], top_n: int = 5, which: str = "residual
         out["methods"][m] = {
             "order": order,
             "kendall_tau": round(kendall_tau(base, order), 3),
+            "tau_b_scores": round(tau_b(scores["product"], scores[m]), 3),
             "top_n_entered": sorted(set(order[:top_n]) - set(base[:top_n])),
             "top_n_left": sorted(set(base[:top_n]) - set(order[:top_n])),
             "largest_rise": max(moved.items(), key=lambda kv: (kv[1], kv[0])),

@@ -62,9 +62,9 @@
   "SSO": 12
  },
  "n_instruments": 31,
- "n_evidence": 54,
+ "n_evidence": 56,
  "evidence_by_status": {
-  "VERIFIED": 54
+  "VERIFIED": 56
  },
  "n_watch": 7,
  "watch_by_kind": {
@@ -74,11 +74,11 @@
  "watch_by_status": {
   "VERIFIED": 7
  },
- "n_penalty_not_stated": 29,
+ "n_penalty_not_stated": 27,
  "n_conflicts": 1,
  "accessed_range": [
   "2026-11-24",
-  "2026-11-24"
+  "2026-12-23"
  ],
  "validation_problems": []
 }
