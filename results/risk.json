@@ -537,6 +537,7 @@
      "R20"
     ],
     "kendall_tau": 0.524,
+    "tau_b_scores": 0.626,
     "top_n_entered": [
      "R02",
      "R04",
@@ -582,6 +583,7 @@
      "R20"
     ],
     "kendall_tau": 0.732,
+    "tau_b_scores": 0.643,
     "top_n_entered": [
      "R12"
     ],
@@ -623,6 +625,7 @@
      "R20"
     ],
     "kendall_tau": 0.463,
+    "tau_b_scores": 0.321,
     "top_n_entered": [
      "R02",
      "R04",

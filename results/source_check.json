@@ -1,8 +1,11 @@
 {
  "checked_on": "2026-11-24",
- "n_rows": 132,
- "n_marked_verified": 116,
- "n_verified_and_found": 116,
+ "agency_checked_on": "2026-12-23",
+ "n_agency_quotes": 84,
+ "n_sso_quotes": 34,
+ "n_rows": 134,
+ "n_marked_verified": 118,
+ "n_verified_and_found": 118,
  "verified_but_not_confirmed": [],
  "source_not_available": [],
  "n_unverified_rows": 16,
@@ -17,43 +20,50 @@
    "table": "obligations",
    "id": "OB-001",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "92db107b6cdf9a6b"
   },
   {
    "table": "obligations",
    "id": "OB-002",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "2ce19853bd9c7835"
   },
   {
    "table": "obligations",
    "id": "OB-003",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "0dfc9d3ff8d530fd"
   },
   {
    "table": "obligations",
    "id": "OB-004",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "35b4b6f72ddd7c12"
   },
   {
    "table": "obligations",
    "id": "OB-005",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "87e6a0b70f31b288"
   },
   {
    "table": "obligations",
    "id": "OB-006",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "c94b248c8fb077e0"
   },
   {
    "table": "obligations",
    "id": "OB-007",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "b2d201c2fac2135c"
   },
   {
    "table": "obligations",
@@ -71,79 +81,92 @@
    "table": "obligations",
    "id": "OB-010",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "d109f2629a374451"
   },
   {
    "table": "obligations",
    "id": "OB-011",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4f75eef109eb24c8"
   },
   {
    "table": "obligations",
    "id": "OB-012",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "181428f71dfc903c"
   },
   {
    "table": "obligations",
    "id": "OB-013",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "257008fc54c0928c"
   },
   {
    "table": "obligations",
    "id": "OB-014",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "0de158347eb33490"
   },
   {
    "table": "obligations",
    "id": "OB-015",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "a9b78544060b753a"
   },
   {
    "table": "obligations",
    "id": "OB-016",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "63108a65a6153a74"
   },
   {
    "table": "obligations",
    "id": "OB-017",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "54c5eda8d6364d2a"
   },
   {
    "table": "obligations",
    "id": "OB-018",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "f5ef3519af2d079a"
   },
   {
    "table": "obligations",
    "id": "OB-019",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "996825370bc325ad"
   },
   {
    "table": "obligations",
    "id": "OB-020",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "21d3f7255faf7811"
   },
   {
    "table": "obligations",
    "id": "OB-021",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "98d7ad8b8fc48a3f"
   },
   {
    "table": "obligations",
    "id": "OB-022",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "8390ab9de5016583"
   },
   {
    "table": "obligations",
@@ -233,577 +256,687 @@
    "table": "obligations",
    "id": "OB-037",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4e51fc39b80f6c91"
   },
   {
    "table": "obligations",
    "id": "OB-038",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "a4075d2e87be7cf4"
   },
   {
    "table": "obligations",
    "id": "OB-039",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "65c9a5691da475dc"
   },
   {
    "table": "obligations",
    "id": "OB-040",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "758aae6073ce20a4"
   },
   {
    "table": "obligations",
    "id": "OB-041",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4acd3661046a0f1a"
   },
   {
    "table": "obligations",
    "id": "OB-042",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "bd2ab00a6cecdab5"
   },
   {
    "table": "obligations",
    "id": "OB-043",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "6aa43ce00e987111"
   },
   {
    "table": "obligations",
    "id": "OB-044",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "745a264f2e328bc3"
   },
   {
    "table": "obligations",
    "id": "OB-045",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "8fe92748e4ba9d6b"
   },
   {
    "table": "obligations",
    "id": "OB-046",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4bfa83fb31e52a29"
   },
   {
    "table": "obligations",
    "id": "OB-047",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "70deb7a439531aab"
   },
   {
    "table": "obligations",
    "id": "OB-048",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "af418509dc9f3c76"
   },
   {
    "table": "obligations",
    "id": "OB-049",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "5edde7b122c92467"
   },
   {
    "table": "obligations",
    "id": "OB-050",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "a752bc02dbce2fe2"
   },
   {
    "table": "obligations",
    "id": "OB-051",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "8bf784c7a7c64084"
   },
   {
    "table": "obligations",
    "id": "OB-052",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "12018f261eaa2d50"
   },
   {
    "table": "obligations",
    "id": "OB-053",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "523409ebf7ef35e2"
   },
   {
    "table": "obligations",
    "id": "OB-054",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "3365e1a5417f2ab1"
   },
   {
    "table": "obligations",
    "id": "OB-055",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "780b1083344b5603"
   },
   {
    "table": "obligations",
    "id": "OB-056",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "396b3dffb108b82a"
   },
   {
    "table": "obligations",
    "id": "OB-057",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "7cb385c7179f406a"
   },
   {
    "table": "obligations",
    "id": "OB-058",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "c74972af6cb9b950"
   },
   {
    "table": "evidence",
    "id": "EV-001",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "df36faf05cd05e8a"
   },
   {
    "table": "evidence",
    "id": "EV-002",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "be6f64659e0af002"
   },
   {
    "table": "evidence",
    "id": "EV-003",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "b950e817bdf813d3"
   },
   {
    "table": "evidence",
    "id": "EV-004",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "170ce96822e316b7"
   },
   {
    "table": "evidence",
    "id": "EV-005",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "320c454664136d8d"
   },
   {
    "table": "evidence",
    "id": "EV-006",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "39c6aabd34c62ce2"
   },
   {
    "table": "evidence",
    "id": "EV-007",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "c09bd711584b15cb"
   },
   {
    "table": "evidence",
    "id": "EV-008",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "511c6cd112041d91"
   },
   {
    "table": "evidence",
    "id": "EV-009",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "ea9aff82748db4ba"
   },
   {
    "table": "evidence",
    "id": "EV-010",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "c36040e76f554103"
   },
   {
    "table": "evidence",
    "id": "EV-011",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "53ed03c86732b523"
   },
   {
    "table": "evidence",
    "id": "EV-012",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "f8682762c2d801eb"
   },
   {
    "table": "evidence",
    "id": "EV-013",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4644d624202ee016"
   },
   {
    "table": "evidence",
    "id": "EV-014",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "8e0e7be36417cdc0"
   },
   {
    "table": "evidence",
    "id": "EV-015",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "c28a063b51a89695"
   },
   {
    "table": "evidence",
    "id": "EV-016",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "a3aebf26c3758a6b"
   },
   {
    "table": "evidence",
    "id": "EV-017",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "bda643fda4d655d8"
   },
   {
    "table": "evidence",
    "id": "EV-018",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4899f043ad1c7d40"
   },
   {
    "table": "evidence",
    "id": "EV-019",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "3897702353469095"
   },
   {
    "table": "evidence",
    "id": "EV-020",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "65f88f98e94c54d0"
   },
   {
    "table": "evidence",
    "id": "EV-021",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4d234c732236ab3b"
   },
   {
    "table": "evidence",
    "id": "EV-022",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "8e0e7be36417cdc0"
   },
   {
    "table": "evidence",
    "id": "EV-023",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "f6b36bb9aa7c83d1"
   },
   {
    "table": "evidence",
    "id": "EV-024",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "5d5cf700977d4514"
   },
   {
    "table": "evidence",
    "id": "EV-025",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "7aeb113b26741aac"
   },
   {
    "table": "evidence",
    "id": "EV-026",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "5add4c86f93673aa"
   },
   {
    "table": "evidence",
    "id": "EV-027",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "d76df7038f136fe7"
   },
   {
    "table": "evidence",
    "id": "EV-028",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "ba9a2202dfae298b"
   },
   {
    "table": "evidence",
    "id": "EV-029",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "148cfd8895e425b0"
   },
   {
    "table": "evidence",
    "id": "EV-030",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "dd11028521f5f823"
   },
   {
    "table": "evidence",
    "id": "EV-031",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "a89a579b8f5f12db"
   },
   {
    "table": "evidence",
    "id": "EV-032",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "ba9a2202dfae298b"
   },
   {
    "table": "evidence",
    "id": "EV-033",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "e9ae10fb4f32a5fa"
   },
   {
    "table": "evidence",
    "id": "EV-034",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "158955891862b7f0"
   },
   {
    "table": "evidence",
    "id": "EV-035",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "9869996379c30b7f"
   },
   {
    "table": "evidence",
    "id": "EV-036",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "b7cf0c07d7f14e37"
   },
   {
    "table": "evidence",
    "id": "EV-037",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "8c2ce41292967cf9"
   },
   {
    "table": "evidence",
    "id": "EV-038",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "351a56364a71bea2"
   },
   {
    "table": "evidence",
    "id": "EV-039",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "70989c8ae2957c48"
   },
   {
    "table": "evidence",
    "id": "EV-040",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "e9c7a5ad480d0b12"
   },
   {
    "table": "evidence",
    "id": "EV-041",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "bab6796e3383f80c"
   },
   {
    "table": "evidence",
    "id": "EV-042",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "63b2507b000cbb68"
   },
   {
    "table": "evidence",
    "id": "EV-043",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "767f8f43441a7ceb"
   },
   {
    "table": "evidence",
    "id": "EV-044",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "ba9caa9d2b0571f7"
   },
   {
    "table": "evidence",
    "id": "EV-045",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4535d39a96a7760d"
   },
   {
    "table": "evidence",
    "id": "EV-046",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "3089c4868586deb5"
   },
   {
    "table": "evidence",
    "id": "EV-047",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "2915b0a50b59deaa"
   },
   {
    "table": "evidence",
    "id": "EV-048",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "12dd2b417017a0e7"
   },
   {
    "table": "evidence",
    "id": "EV-049",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "fe5c8aa86f62c26e"
   },
   {
    "table": "evidence",
    "id": "EV-050",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "dc832222744443a4"
   },
   {
    "table": "evidence",
    "id": "EV-051",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "e4f9c6aeb4503793"
   },
   {
    "table": "evidence",
    "id": "EV-052",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "3a67b2bebe831523"
   },
   {
    "table": "evidence",
    "id": "EV-053",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "88055a0259251e5e"
   },
   {
    "table": "evidence",
    "id": "EV-054",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "ecda5ae5d43bb948"
+  },
+  {
+   "table": "evidence",
+   "id": "EV-055",
+   "status": "VERIFIED",
+   "quote_found": true,
+   "quote_sha256": "3762bd1b42b301f6"
+  },
+  {
+   "table": "evidence",
+   "id": "EV-056",
+   "status": "VERIFIED",
+   "quote_found": true,
+   "quote_sha256": "b522129bf4dfdadf"
   },
   {
    "table": "watch",
    "id": "RW-01",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "aa03b029c219be1c"
   },
   {
    "table": "watch",
    "id": "RW-02",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "4722505971887591"
   },
   {
    "table": "watch",
    "id": "RW-03",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "3d02251736827189"
   },
   {
    "table": "watch",
    "id": "RW-04",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "3db9854386ca2ff2"
   },
   {
    "table": "watch",
    "id": "RW-05",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "09089edf6d8e4b15"
   },
   {
    "table": "watch",
    "id": "RW-06",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "fb5624477267e9b3"
   },
   {
    "table": "watch",
    "id": "RW-07",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "051b6b82c2ad4d72"
   },
   {
    "table": "checklist",
    "id": "CL-01",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "b8c479539aba1914"
   },
   {
    "table": "checklist",
    "id": "CL-02",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "0b500393ccc71c3b"
   },
   {
    "table": "checklist",
    "id": "CL-03",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "b950e817bdf813d3"
   },
   {
    "table": "checklist",
    "id": "CL-04",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "36be6cd525e7e3d3"
   },
   {
    "table": "checklist",
    "id": "CL-05",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "8390ab9de5016583"
   },
   {
    "table": "checklist",
    "id": "CL-06",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "7c253b86bc8394b8"
   },
   {
    "table": "checklist",
    "id": "CL-07",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "bda5b03297fe2e4e"
   },
   {
    "table": "checklist",
    "id": "CL-08",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "20a3021b8b31cbd6"
   },
   {
    "table": "checklist",
    "id": "CL-09",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "64fd036b0cf8f87f"
   },
   {
    "table": "checklist",
    "id": "CL-10",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "787ee4121f77f099"
   },
   {
    "table": "checklist",
    "id": "CL-11",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "f625a3c35c10bba5"
   },
   {
    "table": "checklist",
    "id": "CL-12",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "2ce19853bd9c7835"
   },
   {
    "table": "checklist",
    "id": "CL-13",
    "status": "VERIFIED",
-   "quote_found": true
+   "quote_found": true,
+   "quote_sha256": "36572aa56f826b34"
   }
  ]
 }

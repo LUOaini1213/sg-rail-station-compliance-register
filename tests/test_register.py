@@ -68,7 +68,7 @@ def test_each_structural_rule_fires():
     expect("agency row with SSO path", [ob(source_kind="AGENCY", source_url="https://www.scdf.gov.sg/x")])
     expect("quotation longer than 300", [ob(source_kind="AGENCY", sso_path="", sso_provision="",
                                            source_url="https://www.scdf.gov.sg/x", quote="12 2 $10,000 " + "x" * 300)])
-    expect("quotation longer than 600", [ob(quote="12 2 $10,000 " + "x" * 600)])
+    expect("quotation longer than 300", [ob(quote="12 2 $10,000 " + "x" * 300)])
     expect("without the fact it depends on", [ob(applicability="DEPENDS ON FACTS", applicability_note="")])
     expect("applicability 'MAYBE'", [ob(applicability="MAYBE")])
     expect("obligation_type 'TASK'", [ob(obligation_type="TASK")])

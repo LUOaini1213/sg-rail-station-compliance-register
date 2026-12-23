@@ -52,6 +52,12 @@ def test_kendall_tau_hand_worked():
         risk.kendall_tau(list("ABC"), list("ABD"))
 
 
+def test_tau_b_leaves_ties_tied():
+    assert risk.tau_b([1, 2, 3, 4], [1, 2, 4, 3]) == pytest.approx(4 / 6)            # no ties: the same as tau
+    assert risk.tau_b([1, 1, 2, 3], [1, 2, 3, 3]) == pytest.approx(4 / 5)            # 4 agree, 1 tie on each side
+    assert risk.tau_b([1, 1, 1], [1, 2, 3]) == 0.0
+
+
 def test_method_sensitivity_reports_who_moves():
     out = risk.method_sensitivity(RISKS, top_n=2)
     assert out["baseline"] == ["B", "A", "C", "D", "E"]

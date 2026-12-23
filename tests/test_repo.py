@@ -4,6 +4,7 @@ import json
 import re
 import subprocess
 import sys
+import zipfile
 from pathlib import Path
 
 import pytest
@@ -41,15 +42,19 @@ def test_statute_site_conditions_are_stated_wherever_legislation_is_quoted():
 def test_no_personal_or_local_details_in_tracked_files():
     patterns = {
         "email address": r"[A-Za-z0-9._%+-]+@(?!v\d)[A-Za-z0-9-]+\.[A-Za-z]{2,}",
-        "local path": r"[A-Za-z]:\\\\?Users|/c/Users/|/home/[a-z]+/|C:/Users",
+        "local path": r"(?i)\b[a-z]:[\\/]{1,2}users\b|(?<![\w./-])/(?:(?:mnt/)?[a-z]/users|users|home)/[a-z]",
         "phone number": r"(?<![\d.])(?:\+65[ -]?)?[689]\d{3}[ -]\d{4}(?![\d.])",
         "token": r"gh[pous]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}",
     }
     allowed_email = {"noreply@anthropic.com"}
     for path in tracked():
-        if path.suffix not in TEXT_SUFFIXES or not path.exists():
+        if path.suffix not in TEXT_SUFFIXES | {".xlsx"} or not path.exists():
             continue
-        text = path.read_text(encoding="utf-8", errors="replace")
+        if path.suffix == ".xlsx":
+            with zipfile.ZipFile(path) as z:
+                text = "\n".join(z.read(n).decode("utf-8", errors="replace") for n in z.namelist())
+        else:
+            text = path.read_text(encoding="utf-8", errors="replace")
         for label, pat in patterns.items():
             for m in re.finditer(pat, text):
                 if label == "email address" and (m.group(0) in allowed_email or path.name == "test_repo.py"):
@@ -90,6 +95,7 @@ def test_synthetic_inputs_are_labelled_in_their_file_names_or_fields():
 
 
 def test_source_check_agrees_with_the_tables():
+    from scripts.verify_register import quote_hash
     check = json.loads((ROOT / "results" / "source_check.json").read_text(encoding="utf-8"))
     obligations, evidence, watch = register.load()
     rows = {(t, r["id"]): r for t, table in (("obligations", obligations), ("evidence", evidence), ("watch", watch)) for r in table}
@@ -101,12 +107,34 @@ def test_source_check_agrees_with_the_tables():
         assert x["status"] == r["status"], x["id"]
         if r["status"] == "VERIFIED":
             assert x["quote_found"] is True, f"{x['id']} is marked VERIFIED but its quotation was not found at the last check"
+            assert x["quote_sha256"] == quote_hash(r["quote"]), f"{x['id']}: the quotation was edited after it was last checked"
     assert check["verified_but_not_confirmed"] == [] and check["holidays_not_found"] == []
     manifest = {m["url"] for m in csv.DictReader((ROOT / "data" / "sources_manifest.csv").open(encoding="utf-8"))}
     for r in rows.values():
         if r["status"] == "VERIFIED":
             url = f"https://sso.agc.gov.sg/{r['sso_path']}" if r["source_kind"] == "SSO" else r["source_url"]
             assert url in manifest, f"{r['id']}: source is not in the manifest"
+
+
+def test_source_check_without_its_sources_does_not_touch_the_record(tmp_path, monkeypatch):
+    from scripts import verify_register as vr
+    out, manifest = tmp_path / "check.json", tmp_path / "manifest.csv"
+    for name, path, src in (("OUT", out, vr.OUT), ("MANIFEST", manifest, vr.MANIFEST)):
+        path.write_bytes(src.read_bytes())
+        monkeypatch.setattr(vr, name, path)
+    before = out.read_bytes(), manifest.read_bytes()
+    monkeypatch.setattr(vr.sso, "load_document", lambda path: None)
+    monkeypatch.setattr(vr.sources, "cache_path", lambda url: tmp_path / "empty")
+    for args in (["--offline"], ["--offline", "--agency"]):
+        monkeypatch.setattr(vr.sys, "argv", ["verify_register.py", *args])
+        assert vr.main() == 1
+        assert (out.read_bytes(), manifest.read_bytes()) == before
+
+
+def test_dashboard_shows_the_base_miss_chance():
+    mc = json.loads((ROOT / "results" / "montecarlo.json").read_text(encoding="utf-8"))
+    shown = re.search(r"base chance of ([\d.]+)%", (ROOT / "docs" / "dashboard.html").read_text(encoding="utf-8"))
+    assert float(shown.group(1)) == pytest.approx(100 * mc["assumptions"]["base_miss_probability"])
 
 
 def test_generated_documents_are_up_to_date():
@@ -125,6 +153,7 @@ def test_mutation_record_is_complete():
     assert survivors <= equivalent, f"unexplained surviving mutants: {sorted(survivors - equivalent)}"
     assert data["final"]["total"] == len(mutate.MUTANTS)
     assert data["first"]["killed"] <= data["final"]["killed"]
+    assert data["tests_collected"] == mutate.count_tests()          # the README quotes this count
 
 
 @pytest.mark.golden

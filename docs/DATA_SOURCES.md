@@ -56,7 +56,9 @@ identifies itself as a script (`stationreg/sources.py`; the behaviour is tested 
 
 ## Sources checked
 
-116 of 116 quotations were found in their sources on 2026-11-24: a statute quotation
+118 of 118 quotations were found in their sources: the 34 statute quotations on
+2026-11-24 (not re-checked since, for the reasons above) and the 84 agency quotations on
+2026-12-23, when one BCA page had been re-worded and its two quotations were taken again. A statute quotation
 must appear in the exact provision it is attributed to, an agency quotation in the text of the page. Pages are
 not committed; this table records what was checked.
 
@@ -68,31 +70,31 @@ not committed; this table records what was checked.
 | <https://sso.agc.gov.sg/Act/FSA1993> | SSO | Fire Safety Act 1993 \| Current version as at 24 Nov 2026 | 143262 | bf2c7fec36332b66 |
 | <https://sso.agc.gov.sg/SL/BCA1989-S615-2025> | SSO | Building Control (Reportable Matters) Regulations 2025 \| Current version as at 24 Nov 2026 | 7900 | 63c40d5142bf3c8e |
 | <https://sso.agc.gov.sg/SL/BCA1989-S617-2025> | SSO | Building Control (Exempt Fixed Installations and Fixed Installation Works) Order 2025 \| Current version as at 24 Nov 2026 | 1129 | 81a014fe4885c1fc |
-| <https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/1/news-releases/Updates_on_JB-RTS_link.html> | AGENCY | - | 52698 | 8f3fb7c7dff6050b |
-| <https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/grantors-informed-rts-link-service-targeted-feb-2027.html> | AGENCY | - | 50102 | 890e897b969138c3 |
-| <https://www.mha.gov.sg/media-room/newsroom/infrastructure-protection-act-to-take-effect-from-18-dec-2018/> | AGENCY | - | 440519 | 95845806c6d1a9de |
-| <https://www.mha.gov.sg/media-room/newsroom/introduction-of-cross-border-railways-border-control-co-location-bill/> | AGENCY | - | 460221 | 8bed214f7156d1ac |
-| <https://www.mha.gov.sg/media-room/newsroom/second-reading-of-the-cross-border-railways-border-control-co-location-bill/> | AGENCY | - | 642803 | e4e1c11e1e0df811 |
-| <https://www.mom.gov.sg/employment-practices/public-holidays> | AGENCY | - | 88667 | 9f3e401a8a64d8c9 |
-| <https://www.mom.gov.sg/workplace-safety-and-health/lifting-equipment/regular-inspections> | AGENCY | - | 49987 | 4688752ee68c6e90 |
-| <https://www.mom.gov.sg/workplace-safety-and-health/pressure-vessels/register-a-pressure-vessel> | AGENCY | - | 66255 | dc7323d1d5378e9f |
-| <https://www.mom.gov.sg/workplace-safety-and-health/safety-and-health-management-systems/risk-management> | AGENCY | - | 58261 | 4c92ce916f38eeec |
-| <https://www.mom.gov.sg/workplace-safety-and-health/work-accident-reporting/what-and-when-to-report> | AGENCY | - | 71018 | 285534fdfbff2873 |
-| <https://www.mom.gov.sg/workplace-safety-and-health/work-accident-reporting/who-should-report> | AGENCY | - | 61804 | 9702a7a56589277d |
-| <https://www.mom.gov.sg/workplace-safety-and-health/workplace-safety-and-health-act/liabilities-and-penalties> | AGENCY | - | 51294 | ad2e9fcbddfb67bf |
-| <https://www.mom.gov.sg/workplace-safety-and-health/workplace-safety-and-health-act/what-it-covers> | AGENCY | - | 53975 | e951ad306d3072d1 |
-| <https://www.mot.gov.sg/news-resources/newsroom/speech-by-second-minister-for-transport-ng-chee-meng-for-second-reading-of-the-cross-border-railways-bill/> | AGENCY | - | 421681 | 64a4897f08bf1724 |
+| <https://www.lta.gov.sg/content/ltagov/en/newsroom/2024/1/news-releases/Updates_on_JB-RTS_link.html> | AGENCY | - | 62892 | 926a16763d8074f0 |
+| <https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/grantors-informed-rts-link-service-targeted-feb-2027.html> | AGENCY | - | 60296 | cf9e4eda9c5cd612 |
+| <https://www.mha.gov.sg/media-room/newsroom/infrastructure-protection-act-to-take-effect-from-18-dec-2018/> | AGENCY | - | 270087 | 52407e94d72252ef |
+| <https://www.mha.gov.sg/media-room/newsroom/introduction-of-cross-border-railways-border-control-co-location-bill/> | AGENCY | - | 289838 | 78e4db5e59708c2a |
+| <https://www.mha.gov.sg/media-room/newsroom/second-reading-of-the-cross-border-railways-border-control-co-location-bill/> | AGENCY | - | 472470 | 9543e1d5f029a3aa |
+| <https://www.mom.gov.sg/employment-practices/public-holidays> | AGENCY | - | 87516 | 0b402accee0a741c |
+| <https://www.mom.gov.sg/workplace-safety-and-health/lifting-equipment/regular-inspections> | AGENCY | - | 48836 | 4b6191d298ac5985 |
+| <https://www.mom.gov.sg/workplace-safety-and-health/pressure-vessels/register-a-pressure-vessel> | AGENCY | - | 66257 | 4e96a2a054e9003d |
+| <https://www.mom.gov.sg/workplace-safety-and-health/safety-and-health-management-systems/risk-management> | AGENCY | - | 58264 | 6f8fb45d17b59548 |
+| <https://www.mom.gov.sg/workplace-safety-and-health/work-accident-reporting/what-and-when-to-report> | AGENCY | - | 69865 | 1aaa4f0d293581c7 |
+| <https://www.mom.gov.sg/workplace-safety-and-health/work-accident-reporting/who-should-report> | AGENCY | - | 60652 | 99f3d67cd502d530 |
+| <https://www.mom.gov.sg/workplace-safety-and-health/workplace-safety-and-health-act/liabilities-and-penalties> | AGENCY | - | 51295 | 94e01b26623e71b7 |
+| <https://www.mom.gov.sg/workplace-safety-and-health/workplace-safety-and-health-act/what-it-covers> | AGENCY | - | 53977 | 1b84ff9fcfab0abf |
+| <https://www.mot.gov.sg/news-resources/newsroom/speech-by-second-minister-for-transport-ng-chee-meng-for-second-reading-of-the-cross-border-railways-bill/> | AGENCY | - | 285967 | 22763d5bcac1f19c |
 | <https://www.scdf.gov.sg/docs/default-source/fire-safety-docs/permits-and-certification/introduction-of-three-year-fire-certificate-regime-from-1-april-2026.pdf?sfvrsn=e66df331_1> | AGENCY | - | 466512 | 01a490d368b62951 |
-| <https://www.scdf.gov.sg/home/fire-safety/permits-and-certifications/fire-certificate> | AGENCY | - | 179705 | b430c10ccd13322c |
-| <https://www.scdf.gov.sg/home/fire-safety/permits-and-certifications/fire-safety-manager-(fsm)> | AGENCY | - | 186254 | e4320c82204bc7b9 |
-| <https://www1.bca.gov.sg/safety-and-standards/applications-and-licenses/outdoor-advertising-sign-signboard-licence-application/> | AGENCY | - | 620436 | 622ef03945f69998 |
-| <https://www1.bca.gov.sg/safety-and-standards/lifts-escalators-and-mechanised-car-parking-systems/fixed-installations-legislations/application-for-permit-to-operate/> | AGENCY | - | 467800 | 1389ce693e47c23f |
-| <https://www1.bca.gov.sg/safety-and-standards/lifts-escalators-and-mechanised-car-parking-systems/fixed-installations-legislations/periodic-maintenance-requirements/> | AGENCY | - | 501356 | 598f19330938828c |
-| <https://www1.bca.gov.sg/safety-and-standards/lifts-escalators-and-mechanised-car-parking-systems/fixed-installations-legislations/regulatory-updates/> | AGENCY | - | 540000 | a2ff0e4b6d9a4164 |
-| <https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/> | AGENCY | - | 557635 | a6771e502a75cf5f |
-| <https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/building-energy-benchmarking-report/> | AGENCY | - | 434161 | 35a9c218dbde1d1a |
-| <https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/> | AGENCY | - | 483046 | 4e922fea2712de56 |
-| <https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/periodic-energy-audit-pea/> | AGENCY | - | 490159 | 8ca4d5ca11bc801c |
+| <https://www.scdf.gov.sg/home/fire-safety/permits-and-certifications/fire-certificate> | AGENCY | - | 179704 | 0ce8baba6042f730 |
+| <https://www.scdf.gov.sg/home/fire-safety/permits-and-certifications/fire-safety-manager-(fsm)> | AGENCY | - | 186028 | b96931b5bf0ab2b8 |
+| <https://www1.bca.gov.sg/safety-and-standards/applications-and-licenses/outdoor-advertising-sign-signboard-licence-application/> | AGENCY | - | 508537 | 1a6bcfcb7e5d4f44 |
+| <https://www1.bca.gov.sg/safety-and-standards/lifts-escalators-and-mechanised-car-parking-systems/fixed-installations-legislations/application-for-permit-to-operate/> | AGENCY | - | 310336 | 43e749a90b360ef5 |
+| <https://www1.bca.gov.sg/safety-and-standards/lifts-escalators-and-mechanised-car-parking-systems/fixed-installations-legislations/periodic-maintenance-requirements/> | AGENCY | - | 343923 | ec5eb32bc8cba412 |
+| <https://www1.bca.gov.sg/safety-and-standards/lifts-escalators-and-mechanised-car-parking-systems/fixed-installations-legislations/regulatory-updates/> | AGENCY | - | 382285 | a3e10fc4a1b19531 |
+| <https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/> | AGENCY | - | 404059 | 46416536827f408c |
+| <https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/building-energy-benchmarking-report/> | AGENCY | - | 276665 | f268bf682f8e8566 |
+| <https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/mandatory-energy-improvement-mei-regime/> | AGENCY | - | 325556 | 5bb2e013882fd2c4 |
+| <https://www1.bca.gov.sg/sustainability/legislation-on-environmental-sustainability-for-buildings/existing-buildings/periodic-energy-audit-pea/> | AGENCY | - | 343705 | ffa229e9c0c5bea4 |
 
 Two of the agency sources are copies of regulations published by BCA (print versions marked v14 and v04). They are
 not the gazetted text; the regulation numbers and headings were compared with the table of contents on Singapore

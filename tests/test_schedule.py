@@ -145,6 +145,9 @@ def test_overdue_view_orders_worst_first_and_drops_done_and_upcoming():
     assert [(r["asset_id"], r["status"], r["days_overdue"], r["days_to_statutory"]) for r in view] == [
         ("A1", "OVERDUE", 25, -25), ("A2", "ESCALATE", 0, 5), ("A3", "DUE SOON", 0, 20)]
     assert view[0]["statutory_date"] == "2027-05-31" and view[0]["expiry_date"] == ""
+    # the share from config.json must reach the view: with a zero share nothing before its target date escalates
+    strict = sc.overdue_view([d, c, b, a, done], D(2027, 6, 25), {done.key}, escalate_share=0.0)
+    assert [r["status"] for r in strict] == ["OVERDUE", "DUE SOON", "DUE SOON"]
 
 
 def test_incident_deadline():

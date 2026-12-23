@@ -43,7 +43,9 @@ identifies itself as a script (`stationreg/sources.py`; the behaviour is tested 
 
 ## Sources checked
 
-{{n_quotes_found}} of {{n_quotes}} quotations were found in their sources on {{checked_on}}: a statute quotation
+{{n_quotes_found}} of {{n_quotes}} quotations were found in their sources: the {{n_sso_quotes}} statute quotations on
+{{checked_on}} (not re-checked since, for the reasons above) and the {{n_agency_quotes}} agency quotations on
+{{agency_checked_on}}, when one BCA page had been re-worded and its two quotations were taken again. A statute quotation
 must appear in the exact provision it is attributed to, an agency quotation in the text of the page. Pages are
 not committed; this table records what was checked.
 

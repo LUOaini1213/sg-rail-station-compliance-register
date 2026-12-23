@@ -18,12 +18,15 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Re-run every analysis offline from the committed tables (no network is used)
-        run: python scripts/run_all.py
-      - name: Generated documents are up to date
-        run: python scripts/build_docs.py --check
+      # the tests come first: run_all.py overwrites results/, and the golden tests must read the committed files
       - name: Tests, including the workbook comparison and the golden results
         run: python -m pytest -q
+      - name: Generated documents are up to date
+        run: python scripts/build_docs.py --check
+      - name: Re-run every analysis offline from the committed tables (no network is used)
+        run: python scripts/run_all.py
+      - name: Committed results equal the fresh run (the workbook's zip carries a timestamp, so the tests compare it)
+        run: git diff --exit-code -- results ':!results/station_compliance_register.xlsx'
 
   mutation:
     runs-on: ubuntu-latest

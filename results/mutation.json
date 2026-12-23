@@ -1,6 +1,6 @@
 {
   "n_mutants": 90,
-  "tests_collected": 86,
+  "tests_collected": 89,
   "equivalent": [],
   "files": [
     "stationreg/dates.py",

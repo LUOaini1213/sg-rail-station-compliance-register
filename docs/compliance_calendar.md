@@ -63,7 +63,7 @@ These conventions are ASSUMPTIONS of this study unless a register row quotes a r
 | Nov 2027 | 27 | 7.5 |
 | Dec 2027 | 27 | 7.5 |
 
-Jul 2027 is the peak at 88 hours, 4.5 times the monthly average of 19.
+Jul 2027 is the peak at 87.5 hours, 4.5 times the monthly average of 19.3.
 Weeks above the assumed capacity of 20 hours: 2027-W28 (45 hours), 2027-W30 (30 hours), 2027-W32 (22 hours).
 
 ## Clashes
@@ -73,7 +73,7 @@ service for their yearly test. There are 6 such group-days, 3 of them for lifts;
 worst is 6 of 6 escalators in the 'concourse to platform (south)' group (29 Jul 2027).
 
 If the anchor date of each successive unit of a type is moved 14 days earlier, the same rules give
-0 clashes, 0 weeks over capacity and a peak month of 36 hours
+0 clashes, 0 weeks over capacity and a peak month of 36.5 hours
 (1.9 times the average). Staggering costs some permit days once and removes the bunching for good.
 
 ## Open items on 30 Jun 2027 (SYNTHETIC completion log)
