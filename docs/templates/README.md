@@ -20,8 +20,9 @@ Transit Systems Act and the Cross-Border Railways Acts among them), and this is 
 What would a regulatory compliance register for a rail station building in Singapore contain, and how would it be
 kept current? This repository builds one from public sources in four steps:
 
-1. a **register of obligations** with, for each row, the law, the regulator, the duty-holder as the law words it,
-   and an exact quotation that a script re-checks against the source;
+1. a **register of obligations** with, for each row, the law, the regulator and the duty-holder, and for the
+   {{n_verified}} verified rows an exact quotation that a script found in the source (it can re-check the agency pages at any
+   time; Singapore Statutes Online blocks it, so the statute quotations rest on the check of {{checked_on}});
 2. a **compliance calendar** that turns the dated duties into tasks, alerts and workload for a stylised station;
 3. a **risk register** with defined scales, and tests of how far its ranking depends on scoring choices;
 4. **reader outputs**: a workbook with live formulas, a one-page dashboard, a two-page briefing note and a

@@ -9,7 +9,8 @@ Matching is done after whitespace and typographic normalisation and is otherwise
 Sources are copyrighted and are not committed. The script reads them from the git-ignored working
 cache and requests only what is missing: Singapore Statutes Online pages only between 03:00 and 07:00
 Singapore time (its Terms of Use), agency pages at any time. With --offline nothing is requested. With --agency only the agency pages are
-checked: Singapore Statutes Online is not requested and its rows keep the result of the last full check.
+checked: Singapore Statutes Online is not requested and its rows keep the result of the last full check,
+unless the quotation has been edited since (the record holds a hash of each quotation checked).
 Results go to results/source_check.json and data/sources_manifest.csv, but only when every source to be
 checked was available: a run from an empty cache never replaces the committed record. Exit status 1 if a
 row marked VERIFIED could not be confirmed.
@@ -56,10 +57,15 @@ def page_text(url: str, offline: bool) -> str | None:
     return sources.text_of(url) if raw.exists() else None
 
 
+def quote_hash(quote: str) -> str:
+    """Short hash kept with each result, so that a quotation edited after its check is noticed."""
+    return hashlib.sha256(quote.encode()).hexdigest()[:16]
+
+
 def main() -> int:
     offline, agency_only = "--offline" in sys.argv, "--agency" in sys.argv
     last = json.loads(OUT.read_text(encoding="utf-8")) if agency_only else {}
-    kept = {(x["table"], x["id"]): x["quote_found"] for x in last.get("rows", [])}
+    kept = {(x["table"], x["id"], x["quote_sha256"]): x["quote_found"] for x in last.get("rows", []) if x["quote_found"] is not None}
     obligations, evidence, watch = register.load()
     holidays = register.read(HOLIDAYS) if HOLIDAYS.exists() else []
     rows = [("obligations", r) for r in obligations] + [("evidence", r) for r in evidence] + [("watch", r) for r in watch]
@@ -73,7 +79,8 @@ def main() -> int:
             report.append({"table": table, "id": r["id"], "status": r["status"], "quote_found": None})
             continue
         if r["source_kind"] == "SSO" and agency_only:
-            report.append({"table": table, "id": r["id"], "status": r["status"], "quote_found": kept.get((table, r["id"]))})
+            report.append({"table": table, "id": r["id"], "status": r["status"],
+                           "quote_found": kept.get((table, r["id"], quote_hash(r["quote"]))), "quote_sha256": quote_hash(r["quote"])})
             continue
         if r["source_kind"] == "SSO":
             text, doc = provision_text(r["sso_path"], r["sso_provision"], offline)
@@ -89,7 +96,8 @@ def main() -> int:
                 manifest[r["source_url"]] = {"url": r["source_url"], "kind": "AGENCY", "title": "", "version": "",
                                              "bytes": raw.stat().st_size, "sha256": sources.sha256(raw)}
         found = None if text is None else bool(r["quote"].strip()) and sources.norm(r["quote"]) in text
-        report.append({"table": table, "id": r["id"], "status": r["status"], "quote_found": found})
+        report.append({"table": table, "id": r["id"], "status": r["status"], "quote_found": found,
+                       "quote_sha256": quote_hash(r["quote"])})
     hol_missing = []
     for h in holidays:
         text = page_text(h["source_url"], offline)
@@ -125,7 +133,7 @@ def main() -> int:
     }
     if unchecked or any(page_text(h["source_url"], True) is None for h in holidays):
         print(json.dumps({k: v for k, v in summary.items() if k != "rows"}, indent=1))
-        print(f"NOT WRITTEN: {len(unchecked)} rows had no source to check against; the committed record is unchanged")
+        print(f"NOT WRITTEN: {len(unchecked)} rows could not be checked (no source, or a quotation edited since its check); the committed record is unchanged")
         return 1
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(json.dumps(summary, indent=1) + "\n", encoding="utf-8", newline="\n")

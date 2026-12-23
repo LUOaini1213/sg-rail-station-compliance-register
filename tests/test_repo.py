@@ -95,6 +95,7 @@ def test_synthetic_inputs_are_labelled_in_their_file_names_or_fields():
 
 
 def test_source_check_agrees_with_the_tables():
+    from scripts.verify_register import quote_hash
     check = json.loads((ROOT / "results" / "source_check.json").read_text(encoding="utf-8"))
     obligations, evidence, watch = register.load()
     rows = {(t, r["id"]): r for t, table in (("obligations", obligations), ("evidence", evidence), ("watch", watch)) for r in table}
@@ -106,6 +107,7 @@ def test_source_check_agrees_with_the_tables():
         assert x["status"] == r["status"], x["id"]
         if r["status"] == "VERIFIED":
             assert x["quote_found"] is True, f"{x['id']} is marked VERIFIED but its quotation was not found at the last check"
+            assert x["quote_sha256"] == quote_hash(r["quote"]), f"{x['id']}: the quotation was edited after it was last checked"
     assert check["verified_but_not_confirmed"] == [] and check["holidays_not_found"] == []
     manifest = {m["url"] for m in csv.DictReader((ROOT / "data" / "sources_manifest.csv").open(encoding="utf-8"))}
     for r in rows.values():
