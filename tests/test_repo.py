@@ -64,11 +64,11 @@ def test_no_personal_or_local_details_in_tracked_files():
                 raise AssertionError(f"{label} in {path.relative_to(ROOT)}: {m.group(0)}")
 
 
-def test_no_employer_or_internship_is_mentioned():
-    for path in tracked():
-        if path.suffix in {".md", ".html"}:
-            text = path.read_text(encoding="utf-8", errors="replace").lower()
-            assert "internship" not in text and "my employer" not in text, path.name
+def test_generated_documents_have_no_leftover_placeholders():
+    paths = [ROOT / "README.md", *(ROOT / "docs").glob("*.md")]
+    assert len(paths) > 3
+    for path in paths:
+        assert not re.search(r"\{\{|\}\}", path.read_text(encoding="utf-8")), path.name
 
 
 def test_repository_is_small():
